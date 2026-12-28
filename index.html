@@ -89,9 +89,26 @@
     }
 
     .hero-gradient {
-      background: linear-gradient(105deg, #ffffff 0%, #eefaf5 52%, #dcf5ea 100%);
+      background: linear-gradient(105deg, #f5fbf7 0%, #dff2e6 52%, #cce9d7 100%);
     }
 
+    .pillars-fixed-green {
+      position: relative;
+      isolation: isolate;
+      background: transparent;
+    }
+
+    .pillars-fixed-green::before {
+      content: "";
+      position: sticky;
+      top: 76px;
+      z-index: 0;
+      display: block;
+      height: calc(100svh - 76px);
+      margin-bottom: calc(-100svh + 76px);
+      background: #d9f2e4;
+      pointer-events: none;
+    }
     .teal-banner-gradient {
       background: linear-gradient(100deg, #102840 0%, #0d3b4e 48%, #007a58 100%);
     }
@@ -299,9 +316,10 @@
   </nav>
 
   <main id="main-content">
+    <div class="care-scroll-stack lg:relative">
     <!-- 2. Hero Section -->
     <section id="home"
-      class="hero-gradient border-b border-[#b8ebd4] overflow-hidden scroll-mt-[76px] lg:min-h-[calc(100svh-76px)] lg:flex lg:items-center"
+      class="hero-gradient border-b border-[#b8ebd4] overflow-hidden scroll-mt-[76px] lg:sticky lg:top-[76px] lg:z-0 lg:min-h-[calc(100svh-76px)] lg:flex lg:items-center"
       aria-label="Hero Introduction">
       <div
         class="w-full max-w-[1240px] mx-auto px-5 lg:py-8 grid grid-cols-1 lg:grid-cols-12 items-center gap-0 lg:gap-10">
@@ -404,27 +422,27 @@
     </section>
 
     <!-- 3. Popular Treatments Strip -->
-    <section id="treatments" class="py-10 sm:py-14 bg-white scroll-mt-[76px]"
+    <section id="treatments" class="relative z-10 py-10 sm:py-12 bg-white scroll-mt-[76px] min-h-[calc(100svh-76px)]"
       aria-labelledby="popular-treatments-heading">
       <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div class="flex flex-wrap items-end justify-between gap-3 mb-7">
+        <div class="flex items-center justify-between gap-4 mb-6 sm:mb-7">
           <h2 id="popular-treatments-heading" class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
             Popular Treatments</h2>
           <button type="button" data-open-modal="Treatment Information Enquiry"
-            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
-            View All Treatments <span aria-hidden="true">&rarr;</span>
+            class="shrink-0 inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
+            View All <span class="hidden sm:inline">Treatments</span> <span aria-hidden="true">&rarr;</span>
           </button>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div id="treatment-scroll-track" class="flex gap-3 sm:gap-4 overflow-x-auto overscroll-x-contain pb-3 -mb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" tabindex="0" aria-label="Popular treatments. The row scrolls continuously and pauses while hovered, focused, or touched.">
           <!-- Cardiology -->
           <button type="button" data-open-modal="Allopathy - Cardiology"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            class="group shrink-0 w-[168px] sm:w-[208px] bg-white border border-slate-200 hover:border-[#009068] rounded-2xl p-4 sm:p-5 flex flex-col items-center gap-3 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(15,118,110,0.12)]">
             <div
               class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path
-                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z" />
+                <path d="M3.5 12h4l2-3.5 3 7 2-3.5h6" />
               </svg>
             </div>
             <span class="text-sm font-semibold text-slate-900">Cardiology</span>
@@ -432,11 +450,11 @@
 
           <!-- Orthopedics -->
           <button type="button" data-open-modal="Allopathy - Orthopedics"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            class="group shrink-0 w-[168px] sm:w-[208px] bg-white border border-slate-200 hover:border-[#009068] rounded-2xl p-4 sm:p-5 flex flex-col items-center gap-3 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(15,118,110,0.12)]">
             <div
               class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M12 2v20M8 6h8M7 18h10" />
+                <path d="M8.4 3.3a2.7 2.7 0 0 0 0 3.8l8.5 8.5a2.7 2.7 0 0 0 3.8-3.8l-8.5-8.5a2.7 2.7 0 0 0-3.8 0zM3.3 8.4a2.7 2.7 0 0 0 0 3.8l8.5 8.5a2.7 2.7 0 0 0 3.8-3.8l-8.5-8.5a2.7 2.7 0 0 0-3.8 0zM7.2 6.7l-2.8 2.8M17.3 16.8l-2.8 2.8M12.3 3l-2.8 2.8M22 12.7l-2.8 2.8" />
               </svg>
             </div>
             <span class="text-sm font-semibold text-slate-900">Orthopedics</span>
@@ -444,12 +462,12 @@
 
           <!-- Neurology -->
           <button type="button" data-open-modal="Allopathy - Neurology"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            class="group shrink-0 w-[168px] sm:w-[208px] bg-white border border-slate-200 hover:border-[#009068] rounded-2xl p-4 sm:p-5 flex flex-col items-center gap-3 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(15,118,110,0.12)]">
             <div
               class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M9 12h6M12 9v6" />
+                <path d="M12 3a4 4 0 0 0-7.5 1.8A4 4 0 0 0 3 12a4 4 0 0 0 3.5 6.2A4 4 0 0 0 12 21" />
+                <path d="M12 3a4 4 0 0 1 7.5 1.8A4 4 0 0 1 21 12a4 4 0 0 1-3.5 6.2A4 4 0 0 1 12 21M12 3v18M8 8h.01M16 8h.01M8 15h.01M16 15h.01" />
               </svg>
             </div>
             <span class="text-sm font-semibold text-slate-900">Neurology</span>
@@ -457,11 +475,12 @@
 
           <!-- Oncology -->
           <button type="button" data-open-modal="Allopathy - Oncology"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            class="group shrink-0 w-[168px] sm:w-[208px] bg-white border border-slate-200 hover:border-[#009068] rounded-2xl p-4 sm:p-5 flex flex-col items-center gap-3 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(15,118,110,0.12)]">
             <div
               class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M12 2L4 7v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V7l-8-5z" />
+                <path d="M12 21s-7-4.35-7-11V5l7-3 7 3v5c0 6.65-7 11-7 11z" />
+                <path d="M9.4 9.2c0-1.1 1-2 2.6-2s2.6.9 2.6 2c0 2-2.6 2-2.6 4M12 16.5v.01" />
               </svg>
             </div>
             <span class="text-sm font-semibold text-slate-900">Oncology</span>
@@ -469,7 +488,7 @@
 
           <!-- Panchakarma (Ayurveda) -->
           <button type="button" data-open-modal="Ayurveda - Panchakarma"
-            class="group bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(21,128,61,0.10)]">
+            class="group shrink-0 w-[168px] sm:w-[208px] bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-2xl p-4 sm:p-5 flex flex-col items-center gap-3 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(21,128,61,0.12)]">
             <div
               class="w-12 h-12 rounded-full bg-[#f0fdf4] group-hover:bg-[#dcfce7] text-[#15803d] flex items-center justify-center transition-colors">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
@@ -482,7 +501,7 @@
 
           <!-- Rejuvenation (Ayurveda) -->
           <button type="button" data-open-modal="Ayurveda - Rejuvenation"
-            class="group bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(21,128,61,0.10)]">
+            class="group shrink-0 w-[168px] sm:w-[208px] bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-2xl p-4 sm:p-5 flex flex-col items-center gap-3 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(21,128,61,0.12)]">
             <div
               class="w-12 h-12 rounded-full bg-[#f0fdf4] group-hover:bg-[#dcfce7] text-[#15803d] flex items-center justify-center transition-colors">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
@@ -494,13 +513,10 @@
           </button>
         </div>
       </div>
-    </section>
 
-    <!-- 4. Mid-Page Full-Width Teal Banner -->
-    <section class="py-8 sm:py-10 bg-white" aria-label="Plan Your Medical Journey">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
+    <section class="mt-7 sm:mt-9 w-full max-w-[1240px] mx-auto px-5" aria-label="Plan Your Medical Journey">
         <div
-          class="teal-banner-gradient rounded-[20px] p-7 sm:p-10 text-white flex flex-wrap items-center justify-between gap-6 shadow-[0_12px_32px_rgba(15,118,110,0.18)]">
+          class="teal-banner-gradient rounded-[28px] overflow-hidden p-7 sm:p-10 text-white flex flex-wrap items-center justify-between gap-6 shadow-[0_12px_32px_rgba(15,118,110,0.18)]">
           <div class="max-w-2xl">
             <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug mb-2">
               We make your medical journey safe, smooth, and stress-free.
@@ -515,14 +531,19 @@
             Plan Your Journey
           </button>
         </div>
-      </div>
+      </section>
     </section>
 
+
+
+
+    </div>
+
     <!-- 5. Two Pillars of Care (Soft Mint section) -->
-    <section id="pillars" class="py-12 sm:py-16 lg:py-20 bg-[#eefaf5] scroll-mt-[76px]"
+    <section id="pillars" class="py-8 sm:py-10 lg:py-14 scroll-mt-[76px] pillars-fixed-green"
       aria-labelledby="categories-heading">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div class="max-w-2xl mx-auto text-center mb-12">
+      <div class="relative z-10 w-full max-w-[1240px] mx-auto px-5">
+        <div class="max-w-2xl mx-auto text-center mb-8 sm:mb-10">
           <span
             class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-4">
             Two Pillars of Care
@@ -536,7 +557,7 @@
           </p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
           <!-- Allopathy Card -->
           <article
             class="reveal bg-white border border-slate-200 rounded-[20px] overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
@@ -547,7 +568,7 @@
                 decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                 loading="lazy">
             </div>
-            <div class="p-7 flex flex-col flex-grow">
+            <div class="p-5 sm:p-7 flex flex-col flex-grow">
               <span
                 class="inline-block w-fit text-xs font-semibold px-3 py-1 rounded-full bg-[#eefaf5] text-[#007a58] border border-[#b8ebd4] mb-3">
                 Modern Medicine
@@ -557,7 +578,7 @@
                 Access specialist consultations, advanced diagnostics, surgical procedures, and hospital-based care
                 across leading multi-specialty centres in India.
               </p>
-              <ul class="space-y-2.5 mb-7 text-[0.93rem] text-slate-600">
+              <ul class="space-y-2.5 mb-5 text-[0.93rem] text-slate-600">
                 <li class="flex items-start gap-2.5">
                   <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
                     fill="none" stroke="currentColor" stroke-width="2.5">
@@ -597,7 +618,7 @@
                 decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                 loading="lazy">
             </div>
-            <div class="p-7 flex flex-col flex-grow">
+            <div class="p-5 sm:p-7 flex flex-col flex-grow">
               <span
                 class="inline-block w-fit text-xs font-semibold px-3 py-1 rounded-full bg-[#f0fdf4] text-[#15803d] border border-[#bbf7d0] mb-3">
                 Traditional Wellness
@@ -607,7 +628,7 @@
                 Experience physician-supervised Ayurveda consultations, Panchakarma detoxification, stress recovery, and
                 restorative wellness programmes in serene settings.
               </p>
-              <ul class="space-y-2.5 mb-7 text-[0.93rem] text-slate-600">
+              <ul class="space-y-2.5 mb-5 text-[0.93rem] text-slate-600">
                 <li class="flex items-start gap-2.5">
                   <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
                     fill="none" stroke="currentColor" stroke-width="2.5">
@@ -1148,6 +1169,42 @@
           }
         }, { passive: true });
         updateHeader();
+      }
+
+      // 1b. Popular treatments continuous scroller
+      const treatmentTrack = document.getElementById('treatment-scroll-track');
+      if (treatmentTrack) {
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const originalCards = Array.from(treatmentTrack.children);
+        originalCards.forEach(card => {
+          const clone = card.cloneNode(true);
+          clone.setAttribute('aria-hidden', 'true');
+          clone.inert = true;
+          treatmentTrack.appendChild(clone);
+        });
+
+        let manuallyPaused = reducedMotion;
+        let temporarilyPaused = false;
+        let previousTime = 0;
+        treatmentTrack.addEventListener('pointerenter', () => { temporarilyPaused = true; });
+        treatmentTrack.addEventListener('pointerleave', () => { temporarilyPaused = false; });
+        treatmentTrack.addEventListener('focusin', () => { temporarilyPaused = true; });
+        treatmentTrack.addEventListener('focusout', () => { temporarilyPaused = false; });
+        treatmentTrack.addEventListener('pointerdown', () => { temporarilyPaused = true; });
+        treatmentTrack.addEventListener('pointerup', () => { temporarilyPaused = false; });
+
+        const animateTreatments = (time) => {
+          if (!previousTime) previousTime = time;
+          const elapsed = Math.min(time - previousTime, 40);
+          previousTime = time;
+          if (!manuallyPaused && !temporarilyPaused && !reducedMotion) {
+            const loopPoint = treatmentTrack.scrollWidth / 2;
+            treatmentTrack.scrollLeft += elapsed * 0.032;
+            if (treatmentTrack.scrollLeft >= loopPoint) treatmentTrack.scrollLeft -= loopPoint;
+          }
+          window.requestAnimationFrame(animateTreatments);
+        };
+        window.requestAnimationFrame(animateTreatments);
       }
 
       // 2. Mobile Navigation Drawer
