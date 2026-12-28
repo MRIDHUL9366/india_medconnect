@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Tourism in India | Allopathy &amp; Ayurveda | India MedConnect</title>
+  <meta name="description"
+    content="Plan medical travel to India with international patient coordination for Allopathy hospital care and Ayurveda wellness programmes, including consultation and travel assistance.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <!-- Replace the placeholder domain before launch. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="India MedConnect">
+  <meta property="og:title" content="India MedConnect | Medical Tourism in India">
+  <meta property="og:description"
+    content="Coordinate your healthcare journey in India with Allopathy hospitals and Ayurveda wellness centres.">
+  <meta property="og:url" content="https://www.YOUR-DOMAIN.com/">
+  <meta property="og:image" content="https://www.YOUR-DOMAIN.com/assets/indiamedconnect-social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="India MedConnect | Medical Tourism in India">
+  <meta name="twitter:description"
+    content="International patient coordination for Allopathy and Ayurveda care in India.">
+  <meta name="twitter:image" content="https://www.YOUR-DOMAIN.com/assets/indiamedconnect-social-preview.jpg">
+  <link rel="canonical" href="https://www.YOUR-DOMAIN.com/">
+  <link rel="icon" type="image/png" href="india_medconnect_logo.png">
+  <link rel="preload" as="image" href="hero_kerala_care.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            teal: {
+              primary: '#009068',
+              dark: '#007a58',
+              deeper: '#005f44',
+              light: '#34d399',
+            },
+            mint: {
+              bg: '#eefaf5',
+              soft: '#dcf5ea',
+              border: '#b8ebd4',
+            },
+            ayurveda: {
+              DEFAULT: '#15803d',
+              bg: '#f0fdf4',
+              border: '#bbf7d0',
+            },
+            whatsapp: {
+              DEFAULT: '#25d366',
+              dark: '#1ebe5d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --color-primary: #009068;
+      --color-primary-dark: #007a58;
+      --color-primary-deeper: #005f44;
+      --color-primary-light: #34d399;
+      --color-mint-bg: #eefaf5;
+      --color-mint-soft: #dcf5ea;
+      --color-mint-border: #b8ebd4;
+      --color-text: #0f172a;
+      --color-text-secondary: #475569;
+      --color-text-muted: #64748b;
+      --color-border: #e2e8f0;
+      --color-ayurveda: #15803d;
+      --color-ayurveda-bg: #f0fdf4;
+      --color-ayurveda-border: #bbf7d0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--color-text);
+      background-color: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(105deg, #ffffff 0%, #eefaf5 52%, #dcf5ea 100%);
+    }
+
+    .teal-banner-gradient {
+      background: linear-gradient(100deg, #102840 0%, #0d3b4e 48%, #007a58 100%);
+    }
+
+    /* Prevent accidental viewport overflow without masking page-level layout bugs. */
+    html,
+    body {
+      max-width: 100%;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    a,
+    button {
+      touch-action: manipulation;
+    }
+
+    :focus-visible {
+      outline: 3px solid #009068;
+      outline-offset: 3px;
+    }
+
+    /* Sticky header scrolled elevation */
+    .site-header.scrolled {
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Mobile drawer transitions */
+    #mobile-nav {
+      transform: translateY(-120%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease;
+    }
+
+    #mobile-nav.open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+
+    .js-reveal .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .js-reveal .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js-reveal .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Modal transitions */
+    #consultation-modal {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    #consultation-modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    #consultation-modal .modal-panel {
+      transform: translateY(16px) scale(0.98);
+      transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #consultation-modal.open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "India MedConnect",
+        "url": "https://www.indiamedconnect.example/",
+        "description": "International medical tourism coordination company connecting global patients with Allopathy hospitals and Ayurveda wellness centres in India.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "International Patient Coordination",
+          "telephone": "+91-98765-43210",
+          "availableLanguage": ["English", "Arabic", "Hindi", "Malayalam"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "India MedConnect",
+        "url": "https://www.indiamedconnect.example/"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-white text-slate-900 overflow-x-hidden">
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[2000] focus:bg-[#007a58] focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
+    Skip to main content
+  </a>
+
+  <!-- 1. Sticky Header -->
+  <header
+    class="site-header sticky top-0 z-50 h-[76px] bg-white/95 backdrop-blur-md border-b border-slate-200 flex items-center transition-shadow"
+    role="banner">
+    <div class="w-full max-w-[1240px] mx-auto px-5 flex items-center justify-between gap-4">
+      <!-- Brand Logo: India MedConnect -->
+      <a href="#home" class="flex items-center gap-2.5 shrink-0" aria-label="India MedConnect Home">
+        <img src="india_medconnect_logo.png" alt="India MedConnect Logo" width="44" height="44"
+          class="w-11 h-11 rounded-[10px] object-contain bg-white border border-slate-200/80 p-0.5 shadow-sm shrink-0">
+        <span class="flex flex-col leading-tight">
+          <span class="text-[1.12rem] font-extrabold text-slate-900 tracking-tight">India MedConnect</span>
+          <span class="text-[0.68rem] font-medium text-slate-500 tracking-wide">Medical Tourism Coordination</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden xl:flex items-center gap-5" aria-label="Primary Navigation">
+        <a href="#home"
+          class="text-sm font-semibold text-[#007a58] relative py-1 after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:bg-[#009068] after:rounded">Home</a>
+        <a href="#why-us" class="text-sm font-medium text-slate-600 hover:text-[#007a58] transition-colors">About Us</a>
+        <a href="#treatments"
+          class="text-sm font-medium text-slate-600 hover:text-[#007a58] transition-colors">Treatments</a>
+        <a href="#pillars" class="text-sm font-medium text-slate-600 hover:text-[#007a58] transition-colors">Why
+          India</a>
+        <a href="#hospitals" class="text-sm font-medium text-slate-600 hover:text-[#007a58] transition-colors">Our
+          Hospitals</a>
+        <a href="#stories" class="text-sm font-medium text-slate-600 hover:text-[#007a58] transition-colors">Patient
+          Stories</a>
+        <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-[#007a58] transition-colors">Contact
+          Us</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <button type="button" data-open-modal="General Consultation"
+          class="hidden xl:inline-flex items-center justify-center bg-[#007a58] hover:bg-[#005f44] text-white text-sm font-semibold px-4 py-2.5 rounded-lg shadow-sm hover:shadow-md transition-all min-h-[42px]">
+          Get a Free Consultation
+        </button>
+        <button id="nav-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false"
+          aria-label="Open navigation menu"
+          class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-200 text-slate-800 hover:bg-slate-50 transition-colors">
+          <svg id="menu-icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-nav" aria-label="Mobile Navigation"
+    class="fixed top-[76px] left-0 right-0 z-40 bg-white border-b border-slate-200 shadow-xl px-5 pt-3 pb-6 flex flex-col xl:hidden">
+    <a href="#home" class="mobile-link py-3 text-base font-semibold text-[#007a58] border-b border-slate-100">Home</a>
+    <a href="#why-us"
+      class="mobile-link py-3 text-base font-medium text-slate-700 border-b border-slate-100 hover:text-[#007a58]">About
+      Us</a>
+    <a href="#treatments"
+      class="mobile-link py-3 text-base font-medium text-slate-700 border-b border-slate-100 hover:text-[#007a58]">Treatments</a>
+    <a href="#pillars"
+      class="mobile-link py-3 text-base font-medium text-slate-700 border-b border-slate-100 hover:text-[#007a58]">Why
+      India</a>
+    <a href="#hospitals"
+      class="mobile-link py-3 text-base font-medium text-slate-700 border-b border-slate-100 hover:text-[#007a58]">Our
+      Hospitals</a>
+    <a href="#stories"
+      class="mobile-link py-3 text-base font-medium text-slate-700 border-b border-slate-100 hover:text-[#007a58]">Patient
+      Stories</a>
+    <a href="#contact"
+      class="mobile-link py-3 text-base font-medium text-slate-700 border-b border-slate-100 hover:text-[#007a58]">Contact
+      Us</a>
+    <button type="button" data-open-modal="General Consultation"
+      class="mt-4 w-full bg-[#007a58] hover:bg-[#005f44] text-white font-semibold py-3 rounded-lg shadow-sm transition-colors">
+      Get a Free Consultation
+    </button>
+  </nav>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section id="home"
+      class="hero-gradient border-b border-[#b8ebd4] overflow-hidden scroll-mt-[76px] lg:min-h-[calc(100svh-76px)] lg:flex lg:items-center"
+      aria-label="Hero Introduction">
+      <div
+        class="w-full max-w-[1240px] mx-auto px-5 lg:py-8 grid grid-cols-1 lg:grid-cols-12 items-center gap-0 lg:gap-10">
+        <!-- Left Column -->
+        <div
+          class="lg:col-span-6 min-h-[calc(100svh-76px)] lg:min-h-0 flex flex-col justify-center items-center lg:items-start text-center lg:text-left py-4 sm:py-10 lg:py-0">
+          <span
+            class="inline-flex items-center px-3.5 py-1 rounded-full bg-[#dcf5ea] border border-[#b8ebd4] text-[0.68rem] sm:text-xs font-bold uppercase tracking-[0.1em] text-[#007a58] mb-4 lg:mb-2 lg:px-0 lg:py-0 lg:bg-transparent lg:border-0 lg:rounded-none lg:tracking-[0.12em] lg:text-[#009068]">
+            Trusted Care, Coordinated in India
+          </span>
+          <h1
+            class="text-[clamp(1.8rem,8.6vw,2.35rem)] sm:text-[2.65rem] md:text-5xl lg:text-[3.125rem] font-extrabold leading-[1.12] tracking-tight text-slate-900 mb-4">
+            A bond of care,<br>
+            <span class="text-[#007a58] whitespace-nowrap">a promise of trust</span>
+          </h1>
+          <p
+            class="text-[0.9rem] sm:text-[1.03rem] leading-[1.5] sm:leading-[1.68] text-slate-600 max-w-md sm:max-w-xl mx-auto lg:mx-0 mb-5 sm:mb-6">
+            We connect international patients with trusted hospitals, specialists, and authentic Ayurveda wellness
+            centres in India—guiding every step of your medical travel journey with transparency and care.
+          </p>
+          <div
+            class="w-full max-w-sm sm:max-w-none grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start gap-3 sm:gap-3.5">
+            <a href="#treatments"
+              class="inline-flex items-center justify-center bg-[#007a58] hover:bg-[#005f44] text-white text-[0.82rem] sm:text-base font-semibold px-3 sm:px-6 py-2.5 sm:py-3 rounded-lg shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all min-h-[42px] sm:min-h-[46px] sm:w-auto text-center">
+              Explore Treatments
+            </a>
+            <a href="#pillars"
+              class="inline-flex items-center justify-center bg-white hover:bg-[#eefaf5] text-[#007a58] border-[1.5px] border-[#009068] text-[0.82rem] sm:text-base font-semibold px-3 sm:px-6 py-2.5 sm:py-3 rounded-lg transition-all min-h-[42px] sm:min-h-[46px] sm:w-auto text-center">
+              Why Choose India
+            </a>
+          </div>
+
+          <!-- 4-item floating stats/highlights card -->
+          <div
+            class="mt-5 sm:mt-8 lg:mt-6 w-full max-w-md sm:max-w-none text-left bg-white/95 border border-slate-200 rounded-2xl p-3 sm:p-4 shadow-[0_6px_24px_rgba(15,23,42,0.06)] grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4"
+            role="region" aria-label="Key Coordination Highlights">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-[10px] bg-[#dcf5ea] text-[#007a58] flex items-center justify-center shrink-0">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4" />
+                </svg>
+              </div>
+              <div class="leading-tight">
+                <strong class="block text-[0.95rem] font-bold text-slate-900">Allopathy</strong>
+                <span class="block text-[0.72rem] text-slate-500">Hospital Care</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-[10px] bg-[#f0fdf4] text-[#15803d] flex items-center justify-center shrink-0">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22c4-4 8-7.5 8-12a8 8 0 1 0-16 0c0 4.5 4 8 8 12z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="leading-tight">
+                <strong class="block text-[0.95rem] font-bold text-slate-900">Ayurveda</strong>
+                <span class="block text-[0.72rem] text-slate-500">Holistic Wellness</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-[10px] bg-[#dcf5ea] text-[#007a58] flex items-center justify-center shrink-0">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div class="leading-tight">
+                <strong class="block text-[0.95rem] font-bold text-slate-900">Global</strong>
+                <span class="block text-[0.72rem] text-slate-500">Travel Support</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-[10px] bg-[#dcf5ea] text-[#007a58] flex items-center justify-center shrink-0">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18.8a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div class="leading-tight">
+                <strong class="block text-[0.95rem] font-bold text-slate-900">24/7</strong>
+                <span class="block text-[0.72rem] text-slate-500">Care Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="lg:col-span-6 py-8 sm:py-10 lg:py-0">
+          <div
+            class="rounded-[20px] overflow-hidden shadow-[0_14px_36px_rgba(0,122,88,0.14)] border-4 border-white/90 aspect-[4/3] lg:max-h-[430px] w-full bg-slate-100">
+            <img src="hero_kerala_care.jpg"
+              onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dcf5ea/007a58?text=Kerala+Medical+Tourism+Care';"
+              alt="Kerala-based nurse warmly assisting a patient in a wheelchair with a family member nearby in a bright tropical recovery lounge"
+              width="1000" height="750" class="w-full h-full object-cover object-top" loading="eager"
+              fetchpriority="high" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Popular Treatments Strip -->
+    <section id="treatments" class="py-10 sm:py-14 bg-white scroll-mt-[76px]"
+      aria-labelledby="popular-treatments-heading">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div class="flex flex-wrap items-end justify-between gap-3 mb-7">
+          <h2 id="popular-treatments-heading" class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+            Popular Treatments</h2>
+          <button type="button" data-open-modal="Treatment Information Enquiry"
+            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
+            View All Treatments <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <!-- Cardiology -->
+          <button type="button" data-open-modal="Allopathy - Cardiology"
+            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            <div
+              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <span class="text-sm font-semibold text-slate-900">Cardiology</span>
+          </button>
+
+          <!-- Orthopedics -->
+          <button type="button" data-open-modal="Allopathy - Orthopedics"
+            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            <div
+              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M12 2v20M8 6h8M7 18h10" />
+              </svg>
+            </div>
+            <span class="text-sm font-semibold text-slate-900">Orthopedics</span>
+          </button>
+
+          <!-- Neurology -->
+          <button type="button" data-open-modal="Allopathy - Neurology"
+            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            <div
+              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9 12h6M12 9v6" />
+              </svg>
+            </div>
+            <span class="text-sm font-semibold text-slate-900">Neurology</span>
+          </button>
+
+          <!-- Oncology -->
+          <button type="button" data-open-modal="Allopathy - Oncology"
+            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
+            <div
+              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M12 2L4 7v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V7l-8-5z" />
+              </svg>
+            </div>
+            <span class="text-sm font-semibold text-slate-900">Oncology</span>
+          </button>
+
+          <!-- Panchakarma (Ayurveda) -->
+          <button type="button" data-open-modal="Ayurveda - Panchakarma"
+            class="group bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(21,128,61,0.10)]">
+            <div
+              class="w-12 h-12 rounded-full bg-[#f0fdf4] group-hover:bg-[#dcfce7] text-[#15803d] flex items-center justify-center transition-colors">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <span class="text-sm font-semibold text-slate-900">Panchakarma</span>
+          </button>
+
+          <!-- Rejuvenation (Ayurveda) -->
+          <button type="button" data-open-modal="Ayurveda - Rejuvenation"
+            class="group bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(21,128,61,0.10)]">
+            <div
+              class="w-12 h-12 rounded-full bg-[#f0fdf4] group-hover:bg-[#dcfce7] text-[#15803d] flex items-center justify-center transition-colors">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2" />
+              </svg>
+            </div>
+            <span class="text-sm font-semibold text-slate-900">Rejuvenation</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Mid-Page Full-Width Teal Banner -->
+    <section class="py-8 sm:py-10 bg-white" aria-label="Plan Your Medical Journey">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div
+          class="teal-banner-gradient rounded-[20px] p-7 sm:p-10 text-white flex flex-wrap items-center justify-between gap-6 shadow-[0_12px_32px_rgba(15,118,110,0.18)]">
+          <div class="max-w-2xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug mb-2">
+              We make your medical journey safe, smooth, and stress-free.
+            </h2>
+            <p class="text-white/90 text-[0.98rem] leading-relaxed">
+              From reviewing your medical records with Indian specialists to arranging your visa letter, airport
+              transfer, and recovery stay, our coordinators stay with you at every step.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Plan My Medical Journey"
+            class="inline-flex items-center justify-center border-[1.5px] border-white/80 hover:bg-white hover:text-[#007a58] text-white font-semibold px-6 py-3 rounded-lg transition-all min-h-[46px] w-full sm:w-auto">
+            Plan Your Journey
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Two Pillars of Care (Soft Mint section) -->
+    <section id="pillars" class="py-12 sm:py-16 lg:py-20 bg-[#eefaf5] scroll-mt-[76px]"
+      aria-labelledby="categories-heading">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span
+            class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-4">
+            Two Pillars of Care
+          </span>
+          <h2 id="categories-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-3">
+            Allopathy &amp; Ayurveda Under One Trusted Roof
+          </h2>
+          <p class="text-slate-600 text-base sm:text-[1.05rem]">
+            India uniquely offers both advanced modern medicine and centuries-old holistic Ayurveda. Choose the pathway
+            that aligns with your health goals and physician guidance.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+          <!-- Allopathy Card -->
+          <article
+            class="reveal bg-white border border-slate-200 rounded-[20px] overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
+            <div class="aspect-[16/9] overflow-hidden bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x506/e6f6f4/0f766e?text=Allopathy+Hospital+Care';"
+                alt="Modern multi-specialty hospital corridor in India for Allopathy treatment" width="900" height="506"
+                decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy">
+            </div>
+            <div class="p-7 flex flex-col flex-grow">
+              <span
+                class="inline-block w-fit text-xs font-semibold px-3 py-1 rounded-full bg-[#eefaf5] text-[#007a58] border border-[#b8ebd4] mb-3">
+                Modern Medicine
+              </span>
+              <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2.5">Allopathy Treatment in India</h3>
+              <p class="text-slate-600 text-[0.95rem] mb-5">
+                Access specialist consultations, advanced diagnostics, surgical procedures, and hospital-based care
+                across leading multi-specialty centres in India.
+              </p>
+              <ul class="space-y-2.5 mb-7 text-[0.93rem] text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Cardiology, Orthopedics, Neurology &amp; Oncology</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Diagnostic evaluations &amp; second-opinion coordination</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Structured pre-arrival treatment plans &amp; cost estimates</span>
+                </li>
+              </ul>
+              <button type="button" data-open-modal="Allopathy Treatment in India"
+                class="mt-auto w-full bg-[#007a58] hover:bg-[#005f44] text-white font-semibold py-3 rounded-lg transition-colors min-h-[46px]">
+                Explore Allopathy
+              </button>
+            </div>
+          </article>
+
+          <!-- Ayurveda Card -->
+          <article
+            class="reveal bg-white border border-slate-200 rounded-[20px] overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
+            <div class="aspect-[16/9] overflow-hidden bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x506/f0fdf4/15803d?text=Ayurveda+Wellness+Retreat';"
+                alt="Traditional Ayurveda wellness retreat and holistic therapy in India" width="900" height="506"
+                decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy">
+            </div>
+            <div class="p-7 flex flex-col flex-grow">
+              <span
+                class="inline-block w-fit text-xs font-semibold px-3 py-1 rounded-full bg-[#f0fdf4] text-[#15803d] border border-[#bbf7d0] mb-3">
+                Traditional Wellness
+              </span>
+              <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2.5">Ayurveda Treatment in India</h3>
+              <p class="text-slate-600 text-[0.95rem] mb-5">
+                Experience physician-supervised Ayurveda consultations, Panchakarma detoxification, stress recovery, and
+                restorative wellness programmes in serene settings.
+              </p>
+              <ul class="space-y-2.5 mb-7 text-[0.93rem] text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Panchakarma, Abhyanga &amp; Shirodhara therapies</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Personalised diet, yoga &amp; lifestyle consultations</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Tranquil wellness stays designed for international guests</span>
+                </li>
+              </ul>
+              <button type="button" data-open-modal="Ayurveda Treatment in India"
+                class="mt-auto w-full bg-white hover:bg-[#f0fdf4] text-[#15803d] border-[1.5px] border-[#15803d] font-semibold py-3 rounded-lg transition-colors min-h-[46px]">
+                Explore Ayurveda
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Why Choose India MedConnect -->
+    <section id="why-us" class="py-12 sm:py-16 lg:py-20 bg-white scroll-mt-[76px]" aria-labelledby="why-us-heading">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span
+            class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-4">
+            Why Choose India MedConnect
+          </span>
+          <h2 id="why-us-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-3">
+            Dedicated International Patient Coordination
+          </h2>
+          <p class="text-slate-600 text-base sm:text-[1.05rem]">
+            We act strictly as your transparent medical travel coordinator—helping you make informed decisions with
+            qualified healthcare providers in India.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="reveal bg-white border border-slate-200 hover:border-[#b8ebd4] rounded-2xl p-7 transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(15,118,110,0.09)]">
+            <div class="w-12 h-12 rounded-xl bg-[#dcf5ea] text-[#007a58] flex items-center justify-center mb-5">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2.5">Transparent Coordination</h3>
+            <p class="text-slate-600 text-[0.95rem] leading-relaxed">
+              Clear communication on treatment options, hospital estimates, and travel logistics with no hidden
+              coordination surprises.
+            </p>
+          </div>
+
+          <div
+            class="reveal bg-white border border-slate-200 hover:border-[#b8ebd4] rounded-2xl p-7 transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(15,118,110,0.09)]">
+            <div class="w-12 h-12 rounded-xl bg-[#dcf5ea] text-[#007a58] flex items-center justify-center mb-5">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2.5">Personal Case Coordinator</h3>
+            <p class="text-slate-600 text-[0.95rem] leading-relaxed">
+              A dedicated point of contact assists with medical record sharing, appointment scheduling, language
+              support, and local guidance.
+            </p>
+          </div>
+
+          <div
+            class="reveal bg-white border border-slate-200 hover:border-[#b8ebd4] rounded-2xl p-7 transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(15,118,110,0.09)]">
+            <div class="w-12 h-12 rounded-xl bg-[#dcf5ea] text-[#007a58] flex items-center justify-center mb-5">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2.5">End-to-End Travel Support</h3>
+            <p class="text-slate-600 text-[0.95rem] leading-relaxed">
+              Guidance on medical visa invitation letters, airport pickups, nearby accommodation, and post-discharge
+              follow-up scheduling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Featured Hospitals & Wellness Centres -->
+    <section id="hospitals" class="py-12 sm:py-16 lg:py-20 bg-slate-50 border-y border-slate-200/70 scroll-mt-[76px]"
+      aria-labelledby="featured-hospitals-heading">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+          <div>
+            <span
+              class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-3">
+              Healthcare Network
+            </span>
+            <h2 id="featured-hospitals-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+              Featured Hospitals &amp; Wellness Centres
+            </h2>
+          </div>
+          <button type="button" data-open-modal="Hospital Network Directory Enquiry"
+            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
+            View All Hospitals <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Hospital 1 -->
+          <article
+            class="reveal bg-white border border-slate-200 hover:border-[#b8ebd4] rounded-2xl p-5 flex flex-col transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(15,118,110,0.09)]">
+            <div class="rounded-xl overflow-hidden aspect-[16/10] bg-slate-100 mb-5">
+              <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/e6f6f4/0f766e?text=Multi-Specialty+Hospital';"
+                alt="Representative multi-specialty hospital building in India" width="900" height="506"
+                decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy">
+            </div>
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span
+                class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#eefaf5] text-[#007a58] border border-[#b8ebd4]">Allopathy</span>
+              <span
+                class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 border border-slate-200">Bengaluru
+                (Sample)</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Sample Multi-Specialty Hospital</h3>
+            <p class="text-slate-600 text-[0.93rem] leading-relaxed mb-5 flex-grow">
+              Comprehensive tertiary care facility offering cardiology, orthopedics, neurology, and international
+              patient lounge services. <em class="text-slate-400">(Placeholder profile)</em>
+            </p>
+            <button type="button" data-open-modal="Sample Multi-Specialty Hospital (Bengaluru)"
+              class="w-full bg-white hover:bg-[#eefaf5] text-[#007a58] border-[1.5px] border-[#009068] font-semibold py-2.5 rounded-lg text-sm transition-colors min-h-[42px]">
+              Enquire Now
+            </button>
+          </article>
+
+          <!-- Hospital 2 -->
+          <article
+            class="reveal bg-white border border-slate-200 hover:border-[#b8ebd4] rounded-2xl p-5 flex flex-col transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(15,118,110,0.09)]">
+            <div class="rounded-xl overflow-hidden aspect-[16/10] bg-slate-100 mb-5">
+              <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/e6f6f4/0f766e?text=Heart+%26+Spine+Institute';"
+                alt="Representative advanced clinical centre interior" width="900" height="506" decoding="async"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy">
+            </div>
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span
+                class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#eefaf5] text-[#007a58] border border-[#b8ebd4]">Allopathy</span>
+              <span
+                class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 border border-slate-200">Kochi
+                (Sample)</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Sample Heart &amp; Spine Institute</h3>
+            <p class="text-slate-600 text-[0.93rem] leading-relaxed mb-5 flex-grow">
+              Focused surgical and diagnostic centre providing specialist consultations, cardiac care, and
+              rehabilitation programmes. <em class="text-slate-400">(Placeholder profile)</em>
+            </p>
+            <button type="button" data-open-modal="Sample Heart & Spine Institute (Kochi)"
+              class="w-full bg-white hover:bg-[#eefaf5] text-[#007a58] border-[1.5px] border-[#009068] font-semibold py-2.5 rounded-lg text-sm transition-colors min-h-[42px]">
+              Enquire Now
+            </button>
+          </article>
+
+          <!-- Hospital 3 -->
+          <article
+            class="reveal bg-white border border-slate-200 hover:border-[#bbf7d0] rounded-2xl p-5 flex flex-col transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(21,128,61,0.09)]">
+            <div class="rounded-xl overflow-hidden aspect-[16/10] bg-slate-100 mb-5">
+              <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/f0fdf4/15803d?text=Ayurveda+Retreat+Kerala';"
+                alt="Representative traditional Ayurveda wellness retreat in Kerala" width="900" height="506"
+                decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy">
+            </div>
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span
+                class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#f0fdf4] text-[#15803d] border border-[#bbf7d0]">Ayurveda</span>
+              <span
+                class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 border border-slate-200">Kerala
+                (Sample)</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Sample Ayurveda Retreat</h3>
+            <p class="text-slate-600 text-[0.93rem] leading-relaxed mb-5 flex-grow">
+              Serene wellness campus offering physician-guided Panchakarma, herbal therapies, therapeutic yoga, and
+              dietary care. <em class="text-slate-400">(Placeholder profile)</em>
+            </p>
+            <button type="button" data-open-modal="Sample Ayurveda Retreat (Kerala)"
+              class="w-full bg-white hover:bg-[#f0fdf4] text-[#15803d] border-[1.5px] border-[#15803d] font-semibold py-2.5 rounded-lg text-sm transition-colors min-h-[42px]">
+              Enquire Now
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Your Medical Tourism Journey -->
+    <section id="journey" class="py-12 sm:py-16 lg:py-20 bg-white scroll-mt-[76px]" aria-labelledby="journey-heading">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span
+            class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-4">
+            How It Works
+          </span>
+          <h2 id="journey-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-3">
+            Your Medical Tourism Journey
+          </h2>
+          <p class="text-slate-600 text-base sm:text-[1.05rem]">
+            Four clear stages from your first enquiry to safe recovery and return home.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="reveal bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <span
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">1</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Initial Enquiry</h3>
+            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
+              Share your health goals or medical reports via our secure consultation form or WhatsApp.
+            </p>
+          </div>
+          <div class="reveal bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <span
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">2</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Care Plan &amp; Estimate</h3>
+            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
+              We coordinate specialist reviews so you receive options, indicative timelines, and hospital estimates.
+            </p>
+          </div>
+          <div class="reveal bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <span
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">3</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Travel &amp; Arrival</h3>
+            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
+              Receive assistance with medical visa documentation, airport pickup, accommodation, and appointments.
+            </p>
+          </div>
+          <div class="reveal bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <span
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">4</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Treatment &amp; Follow-Up</h3>
+            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
+              Complete your hospital care or Ayurveda programme with ongoing coordination and post-return follow-up.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Patient Experiences (Soft Mint section) -->
+    <section id="stories" class="py-12 sm:py-16 lg:py-20 bg-[#eefaf5] scroll-mt-[76px]"
+      aria-labelledby="stories-heading">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+          <div>
+            <span
+              class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-3">
+              Patient Experiences
+            </span>
+            <h2 id="stories-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+              Trusted by International Patients
+            </h2>
+          </div>
+          <button type="button" data-open-modal="Share or Request Patient Stories"
+            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
+            Read More Stories <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article
+            class="reveal bg-white border border-slate-200 rounded-2xl p-7 flex flex-col justify-between gap-5 shadow-sm">
+            <p class="text-[0.96rem] text-slate-800 italic leading-relaxed">
+              &ldquo;Every step from sharing my reports to arriving in India was clearly explained. Having a coordinator
+              handle appointments and travel reduced so much stress for my family.&rdquo;
+            </p>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+              <div
+                class="w-11 h-11 rounded-full bg-[#dcf5ea] text-[#007a58] font-bold text-sm flex items-center justify-center shrink-0">
+                AM</div>
+              <div class="leading-tight">
+                <strong class="block text-sm font-bold text-slate-900">A. M. (Sample Story)</strong>
+                <span class="block text-xs text-slate-500 mt-0.5">United Kingdom &bull; Allopathy</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="reveal bg-white border border-slate-200 rounded-2xl p-7 flex flex-col justify-between gap-5 shadow-sm">
+            <p class="text-[0.96rem] text-slate-800 italic leading-relaxed">
+              &ldquo;I travelled to Kerala for a two-week Ayurveda wellness programme. The consultation with the
+              physician, daily therapies, and calm environment were wonderfully organised.&rdquo;
+            </p>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+              <div
+                class="w-11 h-11 rounded-full bg-[#f0fdf4] text-[#15803d] font-bold text-sm flex items-center justify-center shrink-0">
+                SL</div>
+              <div class="leading-tight">
+                <strong class="block text-sm font-bold text-slate-900">S. L. (Sample Story)</strong>
+                <span class="block text-xs text-slate-500 mt-0.5">Germany &bull; Ayurveda</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="reveal bg-white border border-slate-200 rounded-2xl p-7 flex flex-col justify-between gap-5 shadow-sm">
+            <p class="text-[0.96rem] text-slate-800 italic leading-relaxed">
+              &ldquo;Communication over WhatsApp was prompt and respectful. We appreciated the clear distinction between
+              travel coordination and the doctors&rsquo; clinical advice.&rdquo;
+            </p>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+              <div
+                class="w-11 h-11 rounded-full bg-[#dcf5ea] text-[#007a58] font-bold text-sm flex items-center justify-center shrink-0">
+                RK</div>
+              <div class="leading-tight">
+                <strong class="block text-sm font-bold text-slate-900">R. K. (Sample Story)</strong>
+                <span class="block text-xs text-slate-500 mt-0.5">UAE &bull; Allopathy</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Final Teal CTA Banner -->
+    <section id="contact" class="py-12 sm:py-16 lg:py-20 bg-white scroll-mt-[76px]"
+      aria-label="Consultation Call to Action">
+      <div class="w-full max-w-[1240px] mx-auto px-5">
+        <div
+          class="teal-banner-gradient rounded-[20px] p-8 sm:p-11 text-white flex flex-wrap items-center justify-between gap-6 shadow-[0_12px_32px_rgba(15,118,110,0.18)]">
+          <div class="max-w-xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug mb-2">
+              Ready to Explore Healthcare Options in India?
+            </h2>
+            <p class="text-white/90 text-[0.98rem] leading-relaxed">
+              Speak with our international patient coordination team for personalised Allopathy or Ayurveda travel
+              guidance.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3.5 w-full sm:w-auto">
+            <button type="button" data-open-modal="General Consultation"
+              class="inline-flex items-center justify-center bg-white hover:bg-[#eefaf5] text-[#007a58] font-semibold px-6 py-3 rounded-lg shadow-sm transition-all min-h-[46px] flex-1 sm:flex-none">
+              Request Consultation
+            </button>
+            <a href="https://wa.me/919876543210?text=Hello%20India%20MedConnect%2C%20I%20would%20like%20information%20on%20medical%20tourism%20in%20India."
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-[#25d366] hover:bg-[#1ebe5d] text-white font-semibold px-6 py-3 rounded-lg shadow-sm transition-all min-h-[46px] flex-1 sm:flex-none">
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Dark Navy Footer (#102840) -->
+  <footer class="bg-[#102840] text-slate-200 pt-16 pb-8" role="contentinfo">
+    <div class="w-full max-w-[1240px] mx-auto px-5">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Summary -->
+        <div>
+          <a href="#home" class="flex items-center gap-2.5 mb-4" aria-label="India MedConnect Home">
+            <img src="india_medconnect_logo.png" alt="India MedConnect Logo" width="44" height="44"
+              class="w-11 h-11 rounded-[10px] object-contain bg-white p-0.5 shadow-sm shrink-0">
+            <span class="flex flex-col leading-tight">
+              <span class="text-[1.12rem] font-extrabold text-white tracking-tight">India MedConnect</span>
+              <span class="text-[0.68rem] font-medium text-slate-400">Medical Tourism Coordination</span>
+            </span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-xs">
+            Connecting international patients with trusted Allopathy hospitals and authentic Ayurveda wellness centres
+            across India, with end-to-end travel and care coordination.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-white font-semibold text-base mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><a href="#home" class="hover:text-[#34d399] transition-colors">Home</a></li>
+            <li><a href="#why-us" class="hover:text-[#34d399] transition-colors">About Us</a></li>
+            <li><a href="#treatments" class="hover:text-[#34d399] transition-colors">Treatments</a></li>
+            <li><a href="#pillars" class="hover:text-[#34d399] transition-colors">Why India</a></li>
+            <li><a href="#hospitals" class="hover:text-[#34d399] transition-colors">Our Hospitals</a></li>
+            <li><a href="#stories" class="hover:text-[#34d399] transition-colors">Patient Stories</a></li>
+          </ul>
+        </div>
+
+        <!-- Healthcare Categories -->
+        <div>
+          <h4 class="text-white font-semibold text-base mb-4">Healthcare Categories</h4>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><a href="#pillars" class="hover:text-[#34d399] transition-colors">Allopathy &amp; Modern Medicine</a>
+            </li>
+            <li><a href="#pillars" class="hover:text-[#34d399] transition-colors">Ayurveda &amp; Holistic Wellness</a>
+            </li>
+            <li><a href="#journey" class="hover:text-[#34d399] transition-colors">International Patient Journey</a></li>
+            <li><a href="#why-us" class="hover:text-[#34d399] transition-colors">Visa &amp; Travel Assistance</a></li>
+            <li><button type="button" data-open-modal="General Consultation"
+                class="hover:text-[#34d399] transition-colors">Book a Consultation</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Support -->
+        <div>
+          <h4 class="text-white font-semibold text-base mb-4">Contact &amp; Support</h4>
+          <div class="space-y-2.5 text-sm text-slate-300 mb-4">
+            <p>International Patient Desk:<br><span class="text-white font-medium">+91 98765 43210</span> <span
+                class="text-slate-400">(Placeholder)</span></p>
+            <p>Email: <a href="mailto:care@indiamedconnect.example"
+                class="hover:text-[#34d399] transition-colors">care@indiamedconnect.example</a></p>
+            <p>India Hubs: Kochi &amp; Bengaluru</p>
+          </div>
+          <a href="https://wa.me/919876543210?text=Hello%20India%20MedConnect%2C%20I%20would%20like%20information%20on%20medical%20tourism%20in%20India."
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center justify-center bg-[#25d366] hover:bg-[#1ebe5d] text-white text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div
+        class="pt-7 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 text-xs text-slate-400">
+        <span>&copy; 2026 India MedConnect. All rights reserved.</span>
+        <span class="max-w-xl sm:text-right">Medical Disclaimer: India MedConnect provides medical travel coordination
+          only. Diagnosis and treatment are delivered solely by licensed healthcare providers.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 12. Floating WhatsApp Button -->
+  <a href="https://wa.me/919876543210?text=Hello%20India%20MedConnect%2C%20I%20would%20like%20to%20enquire%20about%20treatment%20in%20India."
+    target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
+    class="fixed right-4 bottom-4 sm:right-5 sm:bottom-5 z-40 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25d366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-[0_6px_22px_rgba(37,211,102,0.4)] hover:scale-105 transition-all">
+    <svg width="24" height="24" class="sm:w-[26px] sm:h-[26px]" viewBox="0 0 24 24" fill="currentColor"
+      aria-hidden="true">
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.48 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.48 11.15 9.61 11.01 9.73 10.89C9.84 10.78 9.97 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z" />
+    </svg>
+  </a>
+
+  <!-- Interactive Consultation Modal -->
+  <div id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+    class="fixed inset-0 z-[100] bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div
+      class="modal-panel bg-white rounded-2xl shadow-2xl w-full max-w-lg max-h-[92vh] overflow-y-auto border border-slate-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 sticky top-0 bg-white z-10">
+        <div>
+          <h3 id="modal-title" class="text-lg font-bold text-slate-900">Request a Free Consultation</h3>
+          <p class="text-xs text-slate-500">Our international patient coordinator will respond promptly.</p>
+        </div>
+        <button id="modal-close" type="button" aria-label="Close modal"
+          class="w-9 h-9 rounded-lg flex items-center justify-center text-slate-500 hover:bg-slate-100 hover:text-slate-900 transition-colors">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="modal-form" class="p-6 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="m-name" class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+            <input id="m-name" type="text" required placeholder="e.g. Sarah Johnson"
+              class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-[#009068] focus:ring-2 focus:ring-[#009068]/20">
+          </div>
+          <div>
+            <label for="m-country" class="block text-xs font-semibold text-slate-700 mb-1">Country *</label>
+            <input id="m-country" type="text" required placeholder="e.g. United Kingdom"
+              class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-[#009068] focus:ring-2 focus:ring-[#009068]/20">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="m-email" class="block text-xs font-semibold text-slate-700 mb-1">Email Address *</label>
+            <input id="m-email" type="email" required placeholder="you@example.com"
+              class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-[#009068] focus:ring-2 focus:ring-[#009068]/20">
+          </div>
+          <div>
+            <label for="m-interest" class="block text-xs font-semibold text-slate-700 mb-1">Enquiry Topic</label>
+            <input id="m-interest" type="text" value="General Consultation"
+              class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-slate-50 focus:bg-white focus:outline-none focus:border-[#009068] focus:ring-2 focus:ring-[#009068]/20">
+          </div>
+        </div>
+
+        <div>
+          <label for="m-message" class="block text-xs font-semibold text-slate-700 mb-1">How can we help you? *</label>
+          <textarea id="m-message" rows="3" required
+            placeholder="Tell us about your preferred treatment, timeline, or questions..."
+            class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-[#009068] focus:ring-2 focus:ring-[#009068]/20 resize-y"></textarea>
+        </div>
+
+        <!-- Inline Error / Success Feedback (No alert()) -->
+        <div id="modal-feedback" class="hidden rounded-lg p-3.5 text-sm" role="status"></div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button type="submit"
+            class="flex-1 bg-[#007a58] hover:bg-[#005f44] text-white font-semibold py-2.5 px-5 rounded-lg text-sm shadow-sm transition-colors min-h-[44px]">
+            Submit Request
+          </button>
+          <a id="modal-wa-link" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+            class="hidden items-center justify-center bg-[#25d366] hover:bg-[#1ebe5d] text-white font-semibold py-2.5 px-5 rounded-lg text-sm shadow-sm transition-colors min-h-[44px]">
+            Send via WhatsApp
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.documentElement.classList.add('js-reveal');
+      // 1. Sticky Header Elevation
+      const header = document.querySelector('.site-header');
+      if (header) {
+        let scrollTicking = false;
+        const updateHeader = () => {
+          header.classList.toggle('scrolled', window.scrollY > 12);
+          scrollTicking = false;
+        };
+        window.addEventListener('scroll', () => {
+          if (!scrollTicking) {
+            window.requestAnimationFrame(updateHeader);
+            scrollTicking = true;
+          }
+        }, { passive: true });
+        updateHeader();
+      }
+
+      // 2. Mobile Navigation Drawer
+      const navToggle = document.getElementById('nav-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      const setMenuState = (open) => {
+        if (!mobileNav || !navToggle) return;
+        mobileNav.classList.toggle('open', open);
+        navToggle.setAttribute('aria-expanded', String(open));
+        navToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+      };
+
+      if (navToggle && mobileNav) {
+        navToggle.addEventListener('click', () => {
+          const isOpen = mobileNav.classList.contains('open');
+          setMenuState(!isOpen);
+        });
+        mobileNav.querySelectorAll('a, button').forEach(el => {
+          el.addEventListener('click', () => setMenuState(false));
+        });
+        document.addEventListener('click', (e) => {
+          if (!mobileNav.contains(e.target) && !navToggle.contains(e.target)) {
+            setMenuState(false);
+          }
+        });
+      }
+
+      // 3. Consultation Modal Logic
+      const modal = document.getElementById('consultation-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalForm = document.getElementById('modal-form');
+      const modalInterest = document.getElementById('m-interest');
+      const modalFeedback = document.getElementById('modal-feedback');
+      const modalWaLink = document.getElementById('modal-wa-link');
+
+      const openModal = (topic) => {
+        if (!modal) return;
+        if (modalInterest && topic) modalInterest.value = topic;
+        modalFeedback.className = 'hidden';
+        modalFeedback.textContent = '';
+        modalWaLink.classList.add('hidden');
+        modalWaLink.classList.remove('inline-flex');
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      };
+
+      const closeModal = () => {
+        if (!modal) return;
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      };
+
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openModal(btn.getAttribute('data-open-modal'));
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+        });
+      }
+
+      // Form validation & dynamic WhatsApp preview link
+      if (modalForm) {
+        modalForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('m-name').value.trim();
+          const country = document.getElementById('m-country').value.trim();
+          const email = document.getElementById('m-email').value.trim();
+          const interest = document.getElementById('m-interest').value.trim();
+          const message = document.getElementById('m-message').value.trim();
+
+          if (!name || !country || !email || !message) {
+            modalFeedback.className = 'block rounded-lg p-3.5 text-sm bg-red-50 text-red-800 border border-red-200';
+            modalFeedback.textContent = 'Please fill in all required fields (*) before submitting.';
+            return;
+          }
+
+          const waText = encodeURIComponent(
+            `Hello India MedConnect,\nName: ${name}\nCountry: ${country}\nEmail: ${email}\nTopic: ${interest}\nMessage: ${message}`
+          );
+          modalWaLink.href = `https://wa.me/919876543210?text=${waText}`;
+          modalWaLink.classList.remove('hidden');
+          modalWaLink.classList.add('inline-flex');
+
+          modalFeedback.className = 'block rounded-lg p-3.5 text-sm bg-[#f0fdf4] text-[#15803d] border border-[#bbf7d0]';
+          modalFeedback.textContent = `Thank you, ${name}. Your enquiry is ready. Click “Send via WhatsApp” below to message our coordination desk directly.`;
+        });
+      }
+
+      // 4. Smooth Scroll-Reveal Animations via IntersectionObserver
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && revealEls.length > 0) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => observer.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('visible'));
+      }
+    });
+  </script>
+</body>
+
+</html>
