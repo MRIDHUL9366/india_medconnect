@@ -26,7 +26,7 @@
   <link rel="preload" as="image" href="hero_kerala_care.jpg" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -88,12 +88,20 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    /* Deep forest-green hero gradient */
     .hero-gradient {
-      background: linear-gradient(105deg, #ffffff 0%, #eefaf5 52%, #dcf5ea 100%);
+      background: linear-gradient(108deg, #ffffff 0%, #dcfce7 52%, #14532D 100%);
     }
 
     .teal-banner-gradient {
       background: linear-gradient(100deg, #102840 0%, #0d3b4e 48%, #007a58 100%);
+    }
+
+    /* Hardware-accelerated hero parallax layer */
+    #hero-parallax-content {
+      transform-origin: center top;
+      will-change: transform, opacity;
+      transition: opacity 0.08s linear;
     }
 
     /* Prevent accidental viewport overflow without masking page-level layout bugs. */
@@ -158,6 +166,11 @@
         transform: none;
         transition: none;
       }
+
+      #hero-parallax-content {
+        transform: none !important;
+        opacity: 1 !important;
+      }
     }
 
     /* Modal transitions */
@@ -179,6 +192,805 @@
 
     #consultation-modal.open .modal-panel {
       transform: translateY(0) scale(1);
+    }
+
+    /* === Scoped New Hero & 3D Treatments Sheet (does not affect other sections) === */
+    :root {
+      --imc-g: #0b9e68;
+      --imc-grad: linear-gradient(135deg, #0f4a42 0%, #12616a 45%, #178a67 100%);
+      --imc-ink: #0c1b30;
+      --imc-mu: #5d6b78;
+      --imc-line: #e3eee8;
+      --imc-mint: #e9fbf1;
+    }
+
+    .imc-wrap {
+      width: min(1240px, 100% - 40px);
+      margin-inline: auto;
+    }
+
+    .imc-hero {
+      background: var(--imc-grad);
+      color: #fff;
+      min-height: calc(100svh - 76px);
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .imc-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: stretch;
+      height: min(calc(100svh - 120px), 540px);
+    }
+
+    .imc-hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 0;
+    }
+
+    .imc-tag {
+      display: inline-block;
+      color: #d5f5e6;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .imc-hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(32px, min(4.2vw, 7vh), 52px);
+      font-weight: 800;
+      line-height: 1.12;
+      margin: 0;
+      letter-spacing: 0;
+      color: #fff;
+    }
+
+    .imc-hero h1 span {
+      display: block;
+      color: #8ff0c2;
+    }
+
+    .imc-hero-desc {
+      color: #d5f5e6;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .imc-btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 0;
+    }
+
+    .imc-btn {
+      display: inline-block;
+      background: #fff;
+      color: #0f4a42;
+      border: 1px solid #fff;
+      border-radius: 8px;
+      padding: 11px 20px;
+      font: 700 14px 'Plus Jakarta Sans', system-ui, sans-serif;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: transform .2s, box-shadow .2s, opacity .2s;
+    }
+
+    .imc-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+    }
+
+    .imc-btn.outline {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .imc-facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      background: none;
+      padding: 0;
+      margin: 0;
+      color: var(--imc-ink);
+    }
+
+    .imc-fact {
+      --fc: #0b9e68;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border-radius: 18px 6px;
+      background: linear-gradient(135deg, color-mix(in srgb, var(--fc) 16%, #fff), #fff 70%);
+      border: 1px solid color-mix(in srgb, var(--fc) 30%, transparent);
+      font-weight: 800;
+      font-size: 14px;
+      line-height: 1.25;
+      color: var(--imc-ink);
+    }
+
+    .imc-fact i {
+      flex: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--fc);
+      box-shadow: inset 0 -4px 8px #0003;
+    }
+
+    .imc-fact.a i {
+      background: var(--imc-grad);
+    }
+
+    .imc-fact.v {
+      --fc: #5f8f1f;
+    }
+
+    .imc-fact.g {
+      --fc: #14739c;
+    }
+
+    .imc-fact.t {
+      --fc: #c9641c;
+    }
+
+    .imc-fact svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: #fff;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .imc-fact small {
+      display: block;
+      font-weight: 500;
+      font-size: 12px;
+      color: var(--imc-mu);
+    }
+
+    .imc-photo {
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      border-radius: 18px;
+      border: 3px solid #fff;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    #hx {
+      display: none;
+    }
+
+    /* Popular Treatments Sheet */
+    .imc-sheet {
+      background: #fff;
+      color: var(--imc-ink);
+      padding: 48px 0 64px;
+      position: relative;
+      scroll-margin-top: 76px;
+    }
+
+    .imc-sheet-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .imc-sheet h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(25px, 3vw, 32px);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--imc-ink);
+    }
+
+    .imc-view-all {
+      color: #12795c;
+      font-weight: 600;
+      font-size: 14px;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      padding: 4px 0;
+    }
+
+    .imc-stage {
+      position: relative;
+      height: 250px;
+      perspective: 1000px;
+      transform-style: preserve-3d;
+      margin: 14px 0 28px;
+      overflow: hidden;
+    }
+
+    .imc-stage .imc-tr {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 170px;
+      height: 140px;
+      margin: -70px 0 0 -85px;
+      border: 1px solid var(--imc-line);
+      border-radius: 20px;
+      background: linear-gradient(160deg, #fff, var(--imc-mint));
+      box-shadow: 0 18px 30px -18px #0b9e68aa;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--imc-ink);
+      text-align: center;
+      cursor: pointer;
+      backface-visibility: hidden;
+      will-change: transform;
+      padding: 12px;
+      transition: border-color .2s;
+    }
+
+    .imc-stage .imc-tr b {
+      font-size: 40px;
+      display: block;
+      line-height: 1.1;
+    }
+
+    .imc-stage .imc-tr:hover,
+    .imc-stage .imc-tr:focus-visible {
+      border-color: var(--imc-g);
+    }
+
+    .imc-cta {
+      background: linear-gradient(120deg, #f1fdf6, #c4f0da);
+      color: #0f3f37;
+      border: 1px solid #9fdcc0;
+      box-shadow: 0 22px 36px -26px #0f4a42;
+      border-radius: 18px;
+      padding: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .imc-cta > div {
+      max-width: 700px;
+    }
+
+    .imc-cta h2 {
+      color: #0f3f37;
+      margin-bottom: 8px;
+    }
+
+    .imc-cta p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #1d4f46;
+    }
+
+    .imc-cta .imc-btn {
+      background: var(--imc-grad);
+      color: #fff;
+      border: 0;
+    }
+
+    @media (max-width: 780px) {
+      .imc-hero {
+        height: auto;
+        min-height: 0;
+        display: block;
+        padding: 0 0 28px;
+        background: #0f4a42;
+      }
+
+      .imc-hero-grid {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .imc-hero-copy {
+        position: relative;
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        min-height: calc(100svh - 76px);
+        padding: 18px 16px 14px;
+        background: linear-gradient(180deg, #fff 0%, #fff 40%, #d3f0e2 62%, #178a67 86%, #0f4a42 100%);
+      }
+
+      #hx {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+      }
+
+      .imc-tag {
+        font-size: clamp(10px, 3.1vw, 13px);
+        color: #0f7a54;
+        margin: 0 0 12px;
+      }
+
+      .imc-hero h1 {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        font-size: clamp(30px, min(10.6vw, 6.4svh), 54px);
+        margin: 0 0 14px;
+        letter-spacing: -0.02em;
+        color: #0c1b30;
+      }
+
+      .imc-hero h1 span {
+        color: #0b8a5c;
+      }
+
+      .imc-hero-desc {
+        display: block;
+        font-size: clamp(13px, min(4.1vw, 2.1svh), 18px);
+        line-height: 1.6;
+        color: #4c5b68;
+        margin: 0;
+      }
+
+      .imc-btns,
+      .imc-facts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        width: 100%;
+      }
+
+      .imc-btns {
+        margin: 24px 0 20px;
+      }
+
+      .imc-btns .imc-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 46px;
+        padding: 8px 6px;
+        font-size: 13px;
+        line-height: 1.3;
+        background: var(--imc-grad);
+        color: #fff;
+        border: 0;
+      }
+
+      .imc-btns .imc-btn.outline {
+        background: #fff;
+        color: #12616a;
+        border: 1px solid #b9ddcc;
+      }
+
+      .imc-facts {
+        margin: 0;
+      }
+
+      .imc-fact {
+        min-width: 0;
+        min-height: 62px;
+        margin: 0;
+        padding: 10px;
+        gap: 8px;
+        box-shadow: 0 12px 22px -14px #000a;
+      }
+
+      .imc-photo {
+        display: block;
+        width: calc(100% - 28px);
+        height: auto;
+        aspect-ratio: 4 / 3;
+        margin: 16px auto 0;
+        border-radius: 22px;
+      }
+
+      .imc-cta .imc-btn {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .imc-wrap {
+        width: calc(100% - 28px);
+      }
+
+      .imc-sheet {
+        padding: 36px 0 48px;
+      }
+
+      .imc-stage {
+        height: 200px;
+      }
+
+      .imc-stage .imc-tr {
+        width: 112px;
+        height: 118px;
+        margin: -59px 0 0 -56px;
+        font-size: 12px;
+        padding: 8px;
+      }
+
+      .imc-stage .imc-tr b {
+        font-size: 32px;
+      }
+
+      .imc-fact {
+        padding: 10px;
+        gap: 8px;
+        font-size: 13px;
+      }
+
+      .imc-fact i {
+        width: 36px;
+        height: 36px;
+        border-radius: 11px;
+      }
+
+      .imc-fact svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .imc-fact small {
+        font-size: 11px;
+      }
+
+      .imc-cta {
+        padding: 22px;
+      }
+    }
+
+    /* === Approved Upgrades: Desktop/Mobile Hero Gradient, DNA Helix & 3-Column Pillars === */
+    @media (min-width: 781px) {
+      .imc-hero {
+        position: relative;
+        isolation: isolate;
+        color: var(--imc-ink);
+        background: linear-gradient(180deg, #fff 0%, #fff 20%, #e0f4ea 36%, #b3e0cc 50%, #4aa782 66%, #178a67 78%, #0f4a42 100%);
+      }
+
+      .imc-tag {
+        color: #0f7a54;
+      }
+
+      .imc-hero h1 {
+        color: #0c1b30;
+      }
+
+      .imc-hero h1 span {
+        color: #0b8a5c;
+      }
+
+      .imc-hero-desc {
+        color: #24343f;
+      }
+
+      .imc-btns .imc-btn:not(.outline) {
+        background: var(--imc-grad);
+        color: #fff;
+        border: 0;
+      }
+
+      .imc-btns .imc-btn.outline {
+        background: #fff;
+        color: #12616a;
+        border-color: #b9ddcc;
+      }
+
+      .imc-hero-copy {
+        position: static;
+      }
+
+      .imc-photo {
+        position: relative;
+      }
+
+      #hx {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+      }
+    }
+
+    @media (max-width: 780px) and (min-height: 700px) {
+      .imc-tag {
+        margin-bottom: 6px;
+      }
+
+      .imc-hero h1 {
+        font-size: min(calc((100vw - 32px) / 8.4), 7.6svh, 64px);
+        line-height: 1.18;
+        margin: 4px 0;
+      }
+
+      .imc-hero-desc {
+        font-size: clamp(15px, min(4.2vw, 2.3svh), 19px);
+        line-height: 1.75;
+      }
+
+      .imc-btns .imc-btn {
+        min-height: clamp(52px, 6.8svh, 60px);
+        font-size: 15px;
+      }
+
+      .imc-fact {
+        min-height: clamp(80px, 11.6svh, 108px);
+        padding: 12px 10px;
+      }
+    }
+
+    @media (max-width: 780px) and (max-height: 699px) {
+      .imc-fact {
+        min-height: 54px;
+        padding: 8px;
+      }
+
+      .imc-hero-desc {
+        line-height: 1.45;
+      }
+
+      .imc-btns .imc-btn {
+        min-height: 42px;
+      }
+    }
+
+    @media (max-width: 359px) {
+      .imc-fact {
+        padding: 8px;
+        gap: 6px;
+        font-size: 12px;
+      }
+
+      .imc-fact i {
+        width: 26px;
+        height: 26px;
+      }
+
+      .imc-fact small {
+        font-size: 9.5px;
+      }
+
+      .imc-btns .imc-btn {
+        font-size: 12px;
+      }
+    }
+
+    /* Scoped 3-Column Pillars Section */
+    .imc-pill {
+      background: var(--imc-grad);
+      padding: 64px 0;
+      color: #fff;
+      scroll-margin-top: 76px;
+    }
+
+    .imc-pill-head {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 36px;
+    }
+
+    .imc-pill-head .imc-pill-tag {
+      display: inline-block;
+      background: var(--imc-mint);
+      color: var(--imc-g);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    .imc-pill-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(25px, 3vw, 32px);
+      font-weight: 700;
+      line-height: 1.25;
+      color: #fff;
+    }
+
+    .imc-pill-head p {
+      color: #d5f5e6;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-top: 8px;
+    }
+
+    .imc-pill-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .imc-pill-card {
+      background: #fff;
+      color: var(--imc-ink);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .imc-pill-card img {
+      width: 100%;
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+      display: block;
+    }
+
+    .imc-pill-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .imc-pill-body .imc-pill-tag {
+      align-self: flex-start;
+      display: inline-block;
+      color: var(--imc-g);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .imc-pill-body h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--imc-ink);
+    }
+
+    .imc-pill-body p {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--imc-mu);
+    }
+
+    .imc-pill-body ul {
+      list-style: none;
+      font-size: 14px;
+      color: var(--imc-mu);
+      flex: 1;
+      padding: 0;
+      margin: 0;
+    }
+
+    .imc-pill-body li {
+      margin: 6px 0;
+    }
+
+    .imc-pill-body li::before {
+      content: "✓ ";
+      color: var(--imc-g);
+      font-weight: 800;
+    }
+
+    .imc-pill-btn {
+      display: inline-block;
+      background: var(--imc-grad);
+      color: #fff;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      padding: 11px 20px;
+      font: 700 15px 'Plus Jakarta Sans', system-ui, sans-serif;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .imc-pill-btn.outline {
+      background: #fff;
+      color: var(--imc-g);
+      border-color: var(--imc-line);
+    }
+
+    @media (min-width: 781px) and (max-width: 980px) {
+      .imc-pill-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: auto;
+      }
+    }
+
+    @media (min-width: 981px) {
+      .imc-pill {
+        min-height: calc(100svh - 76px);
+        padding: 14px 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .imc-pill .imc-wrap {
+        width: min(1240px, 100% - 40px);
+      }
+
+      .imc-pill-head {
+        max-width: 900px;
+        margin-bottom: 12px;
+      }
+
+      .imc-pill-head .imc-pill-tag {
+        margin-bottom: 4px;
+      }
+
+      .imc-pill-head h2 {
+        font-size: clamp(25px, 4.4vh, 34px);
+      }
+
+      .imc-pill-head p {
+        display: none;
+      }
+
+      .imc-pill-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .imc-pill-card img {
+        height: clamp(130px, 25vh, 240px);
+        aspect-ratio: auto;
+      }
+
+      .imc-pill-body {
+        padding: 18px;
+        gap: 10px;
+      }
+
+      .imc-pill-body li {
+        margin: 3px 0;
+      }
+    }
+
+    @media (min-width: 981px) and (max-height: 640px) {
+      .imc-pill-body p {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .imc-pill {
+        padding: 48px 0;
+      }
     }
   </style>
   <script type="application/ld+json">
@@ -207,7 +1019,7 @@
   </script>
 </head>
 
-<body class="bg-white text-slate-900 overflow-x-hidden">
+<body class="bg-white text-slate-900 overflow-x-clip">
   <!-- Skip Link for Accessibility -->
   <a href="#main-content"
     class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[2000] focus:bg-[#007a58] focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
@@ -300,340 +1112,129 @@
 
   <main id="main-content">
     <!-- 2. Hero Section -->
-    <section id="home"
-      class="hero-gradient border-b border-[#b8ebd4] overflow-hidden scroll-mt-[76px] lg:min-h-[calc(100svh-76px)] lg:flex lg:items-center"
-      aria-label="Hero Introduction">
-      <div
-        class="w-full max-w-[1240px] mx-auto px-5 lg:py-8 grid grid-cols-1 lg:grid-cols-12 items-center gap-0 lg:gap-10">
-        <!-- Left Column -->
-        <div
-          class="lg:col-span-6 min-h-[calc(100svh-76px)] lg:min-h-0 flex flex-col justify-center items-center lg:items-start text-center lg:text-left py-4 sm:py-10 lg:py-0">
-          <span
-            class="inline-flex items-center px-3.5 py-1 rounded-full bg-[#dcf5ea] border border-[#b8ebd4] text-[0.68rem] sm:text-xs font-bold uppercase tracking-[0.1em] text-[#007a58] mb-4 lg:mb-2 lg:px-0 lg:py-0 lg:bg-transparent lg:border-0 lg:rounded-none lg:tracking-[0.12em] lg:text-[#009068]">
-            Trusted Care, Coordinated in India
-          </span>
-          <h1
-            class="text-[clamp(1.8rem,8.6vw,2.35rem)] sm:text-[2.65rem] md:text-5xl lg:text-[3.125rem] font-extrabold leading-[1.12] tracking-tight text-slate-900 mb-4">
-            A bond of care,<br>
-            <span class="text-[#007a58] whitespace-nowrap">a promise of trust</span>
-          </h1>
-          <p
-            class="text-[0.9rem] sm:text-[1.03rem] leading-[1.5] sm:leading-[1.68] text-slate-600 max-w-md sm:max-w-xl mx-auto lg:mx-0 mb-5 sm:mb-6">
-            We connect international patients with trusted hospitals, specialists, and authentic Ayurveda wellness
-            centres in India—guiding every step of your medical travel journey with transparency and care.
-          </p>
-          <div
-            class="w-full max-w-sm sm:max-w-none grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center lg:justify-start gap-3 sm:gap-3.5">
-            <a href="#treatments"
-              class="inline-flex items-center justify-center bg-[#007a58] hover:bg-[#005f44] text-white text-[0.82rem] sm:text-base font-semibold px-3 sm:px-6 py-2.5 sm:py-3 rounded-lg shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all min-h-[42px] sm:min-h-[46px] sm:w-auto text-center">
-              Explore Treatments
-            </a>
-            <a href="#pillars"
-              class="inline-flex items-center justify-center bg-white hover:bg-[#eefaf5] text-[#007a58] border-[1.5px] border-[#009068] text-[0.82rem] sm:text-base font-semibold px-3 sm:px-6 py-2.5 sm:py-3 rounded-lg transition-all min-h-[42px] sm:min-h-[46px] sm:w-auto text-center">
-              Why Choose India
-            </a>
+    <section class="imc-hero scroll-mt-[76px]" id="home" aria-label="Hero Introduction">
+      <div class="imc-wrap imc-hero-grid">
+        <div class="imc-hero-copy">
+          <canvas id="hx" aria-hidden="true"></canvas>
+          <span class="imc-tag">Medical tourism in Kerala, India</span>
+          <h1>A bond of care, <span>a promise of trust</span></h1>
+          <p class="imc-hero-desc">We connect international patients with trusted hospitals, specialists, and authentic Ayurveda wellness centres in India, guiding every step of your medical travel journey with transparency and care.</p>
+          <div class="imc-btns">
+            <a class="imc-btn" href="#treatments">Explore Treatments</a>
+            <a class="imc-btn outline" href="#pillars">Why Choose India</a>
           </div>
-
-          <!-- 4-item floating stats/highlights card -->
-          <div
-            class="mt-5 sm:mt-8 lg:mt-6 w-full max-w-md sm:max-w-none text-left bg-white/95 border border-slate-200 rounded-2xl p-3 sm:p-4 shadow-[0_6px_24px_rgba(15,23,42,0.06)] grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4"
-            role="region" aria-label="Key Coordination Highlights">
-            <div class="flex items-center gap-2.5">
-              <div class="w-9 h-9 rounded-[10px] bg-[#dcf5ea] text-[#007a58] flex items-center justify-center shrink-0">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4" />
-                </svg>
-              </div>
-              <div class="leading-tight">
-                <strong class="block text-[0.95rem] font-bold text-slate-900">Allopathy</strong>
-                <span class="block text-[0.72rem] text-slate-500">Hospital Care</span>
-              </div>
+          <div class="imc-facts" role="region" aria-label="Key Coordination Highlights">
+            <div class="imc-fact a">
+              <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" /></svg></i>
+              <span>Allopathy<small>Hospital care</small></span>
             </div>
-            <div class="flex items-center gap-2.5">
-              <div class="w-9 h-9 rounded-[10px] bg-[#f0fdf4] text-[#15803d] flex items-center justify-center shrink-0">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 22c4-4 8-7.5 8-12a8 8 0 1 0-16 0c0 4.5 4 8 8 12z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-              </div>
-              <div class="leading-tight">
-                <strong class="block text-[0.95rem] font-bold text-slate-900">Ayurveda</strong>
-                <span class="block text-[0.72rem] text-slate-500">Holistic Wellness</span>
-              </div>
+            <div class="imc-fact v">
+              <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C4 9 11 4 20 4c0 10-6 16-15 15zM5 19l9-9" /></svg></i>
+              <span>Ayurveda<small>Holistic wellness</small></span>
             </div>
-            <div class="flex items-center gap-2.5">
-              <div class="w-9 h-9 rounded-[10px] bg-[#dcf5ea] text-[#007a58] flex items-center justify-center shrink-0">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10" />
-                  <path
-                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                </svg>
-              </div>
-              <div class="leading-tight">
-                <strong class="block text-[0.95rem] font-bold text-slate-900">Global</strong>
-                <span class="block text-[0.72rem] text-slate-500">Travel Support</span>
-              </div>
+            <div class="imc-fact g">
+              <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18" /></svg></i>
+              <span>Global<small>Travel support</small></span>
             </div>
-            <div class="flex items-center gap-2.5">
-              <div class="w-9 h-9 rounded-[10px] bg-[#dcf5ea] text-[#007a58] flex items-center justify-center shrink-0">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18.8a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-              </div>
-              <div class="leading-tight">
-                <strong class="block text-[0.95rem] font-bold text-slate-900">24/7</strong>
-                <span class="block text-[0.72rem] text-slate-500">Care Support</span>
-              </div>
+            <div class="imc-fact t">
+              <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v5H5a1 1 0 01-1-1zM20 14h-3v5h2a1 1 0 001-1z" /></svg></i>
+              <span>24/7<small>Care support</small></span>
             </div>
           </div>
         </div>
+        <img class="imc-photo" src="hero_kerala_care.jpg"
+          onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dcf5ea/007a58?text=Kerala+Medical+Tourism+Care';"
+          alt="A nurse and family member with an elderly patient in a wheelchair"
+          width="1000" height="750" loading="eager" fetchpriority="high" decoding="async">
+      </div>
+    </section>
 
-        <!-- Right Column -->
-        <div class="lg:col-span-6 py-8 sm:py-10 lg:py-0">
-          <div
-            class="rounded-[20px] overflow-hidden shadow-[0_14px_36px_rgba(0,122,88,0.14)] border-4 border-white/90 aspect-[4/3] lg:max-h-[430px] w-full bg-slate-100">
-            <img src="hero_kerala_care.jpg"
-              onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dcf5ea/007a58?text=Kerala+Medical+Tourism+Care';"
-              alt="Kerala-based nurse warmly assisting a patient in a wheelchair with a family member nearby in a bright tropical recovery lounge"
-              width="1000" height="750" class="w-full h-full object-cover object-top" loading="eager"
-              fetchpriority="high" decoding="async">
+    <!-- 3. Popular Treatments 3D Carousel Sheet -->
+    <section class="imc-sheet scroll-mt-[76px]" id="treatments" aria-labelledby="popular-treatments-heading">
+      <div class="imc-wrap">
+        <div class="imc-sheet-row">
+          <h2 id="popular-treatments-heading">Top Medical Treatments in Kerala, India</h2>
+          <button type="button" class="imc-view-all" data-open-modal="Treatment Information Enquiry">View all treatments</button>
+        </div>
+        <div class="imc-stage" id="st" aria-label="Popular treatments carousel">
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Cardiology"><b>&#10084;&#65039;</b>Cardiology</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Orthopedics"><b>&#129460;</b>Orthopedics</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Neurology"><b>&#129504;</b>Neurology</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Oncology"><b>&#127895;&#65039;</b>Oncology</button>
+          <button type="button" class="imc-tr" data-open-modal="Ayurveda - Panchakarma"><b>&#127807;</b>Panchakarma</button>
+          <button type="button" class="imc-tr" data-open-modal="Ayurveda - Rejuvenation"><b>&#129719;</b>Rejuvenation</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Spine Care"><b>&#129485;</b>Spine Care</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Eye Care"><b>&#128065;&#65039;</b>Eye Care</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Dental Care"><b>&#129463;</b>Dental Care</button>
+          <button type="button" class="imc-tr" data-open-modal="Allopathy - Cosmetic Surgery"><b>&#10024;</b>Cosmetic Surgery</button>
+        </div>
+        <div class="imc-cta">
+          <div>
+            <h2>Safe, Stress-Free Medical Travel to India</h2>
+            <p>From reviewing your medical records with Indian specialists to arranging your visa letter, airport transfer, and recovery stay, our coordinators stay with you at every step.</p>
           </div>
+          <button type="button" class="imc-btn" data-open-modal="Plan My Medical Journey">Plan Your Journey</button>
         </div>
       </div>
     </section>
 
-    <!-- 3. Popular Treatments Strip -->
-    <section id="treatments" class="py-10 sm:py-14 bg-white scroll-mt-[76px]"
-      aria-labelledby="popular-treatments-heading">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div class="flex flex-wrap items-end justify-between gap-3 mb-7">
-          <h2 id="popular-treatments-heading" class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
-            Popular Treatments</h2>
-          <button type="button" data-open-modal="Treatment Information Enquiry"
-            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
-            View All Treatments <span aria-hidden="true">&rarr;</span>
-          </button>
+    <!-- 5. Allopathy, Ayurveda and Yoga Pillars -->
+    <section class="imc-pill scroll-mt-[76px]" id="pillars" aria-labelledby="categories-heading">
+      <div class="imc-wrap">
+        <div class="imc-pill-head">
+          <span class="imc-pill-tag">Hospital care and Ayurveda wellness</span>
+          <h2 id="categories-heading">Allopathy, Ayurveda and Yoga for International Patients</h2>
+          <p>India offers both advanced modern medicine and centuries-old holistic Ayurveda. Choose the pathway that fits your health goals and physician guidance.</p>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-          <!-- Cardiology -->
-          <button type="button" data-open-modal="Allopathy - Cardiology"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
-            <div
-              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path
-                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-              </svg>
-            </div>
-            <span class="text-sm font-semibold text-slate-900">Cardiology</span>
-          </button>
-
-          <!-- Orthopedics -->
-          <button type="button" data-open-modal="Allopathy - Orthopedics"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
-            <div
-              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M12 2v20M8 6h8M7 18h10" />
-              </svg>
-            </div>
-            <span class="text-sm font-semibold text-slate-900">Orthopedics</span>
-          </button>
-
-          <!-- Neurology -->
-          <button type="button" data-open-modal="Allopathy - Neurology"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
-            <div
-              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M9 12h6M12 9v6" />
-              </svg>
-            </div>
-            <span class="text-sm font-semibold text-slate-900">Neurology</span>
-          </button>
-
-          <!-- Oncology -->
-          <button type="button" data-open-modal="Allopathy - Oncology"
-            class="group bg-white border border-slate-200 hover:border-[#009068] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(15,118,110,0.10)]">
-            <div
-              class="w-12 h-12 rounded-full bg-[#eefaf5] group-hover:bg-[#dcf5ea] text-[#007a58] flex items-center justify-center transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M12 2L4 7v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V7l-8-5z" />
-              </svg>
-            </div>
-            <span class="text-sm font-semibold text-slate-900">Oncology</span>
-          </button>
-
-          <!-- Panchakarma (Ayurveda) -->
-          <button type="button" data-open-modal="Ayurveda - Panchakarma"
-            class="group bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(21,128,61,0.10)]">
-            <div
-              class="w-12 h-12 rounded-full bg-[#f0fdf4] group-hover:bg-[#dcfce7] text-[#15803d] flex items-center justify-center transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
-                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-              </svg>
-            </div>
-            <span class="text-sm font-semibold text-slate-900">Panchakarma</span>
-          </button>
-
-          <!-- Rejuvenation (Ayurveda) -->
-          <button type="button" data-open-modal="Ayurveda - Rejuvenation"
-            class="group bg-white border border-[#bbf7d0] hover:border-[#15803d] rounded-xl p-5 flex flex-col items-center gap-3 text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_12px_26px_rgba(21,128,61,0.10)]">
-            <div
-              class="w-12 h-12 rounded-full bg-[#f0fdf4] group-hover:bg-[#dcfce7] text-[#15803d] flex items-center justify-center transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2" />
-              </svg>
-            </div>
-            <span class="text-sm font-semibold text-slate-900">Rejuvenation</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Mid-Page Full-Width Teal Banner -->
-    <section class="py-8 sm:py-10 bg-white" aria-label="Plan Your Medical Journey">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div
-          class="teal-banner-gradient rounded-[20px] p-7 sm:p-10 text-white flex flex-wrap items-center justify-between gap-6 shadow-[0_12px_32px_rgba(15,118,110,0.18)]">
-          <div class="max-w-2xl">
-            <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug mb-2">
-              We make your medical journey safe, smooth, and stress-free.
-            </h2>
-            <p class="text-white/90 text-[0.98rem] leading-relaxed">
-              From reviewing your medical records with Indian specialists to arranging your visa letter, airport
-              transfer, and recovery stay, our coordinators stay with you at every step.
-            </p>
-          </div>
-          <button type="button" data-open-modal="Plan My Medical Journey"
-            class="inline-flex items-center justify-center border-[1.5px] border-white/80 hover:bg-white hover:text-[#007a58] text-white font-semibold px-6 py-3 rounded-lg transition-all min-h-[46px] w-full sm:w-auto">
-            Plan Your Journey
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Two Pillars of Care (Soft Mint section) -->
-    <section id="pillars" class="py-12 sm:py-16 lg:py-20 bg-[#eefaf5] scroll-mt-[76px]"
-      aria-labelledby="categories-heading">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div class="max-w-2xl mx-auto text-center mb-12">
-          <span
-            class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-4">
-            Two Pillars of Care
-          </span>
-          <h2 id="categories-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-3">
-            Allopathy &amp; Ayurveda Under One Trusted Roof
-          </h2>
-          <p class="text-slate-600 text-base sm:text-[1.05rem]">
-            India uniquely offers both advanced modern medicine and centuries-old holistic Ayurveda. Choose the pathway
-            that aligns with your health goals and physician guidance.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
-          <!-- Allopathy Card -->
-          <article
-            class="reveal bg-white border border-slate-200 rounded-[20px] overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
-            <div class="aspect-[16/9] overflow-hidden bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80"
-                onerror="this.onerror=null;this.src='https://placehold.co/900x506/e6f6f4/0f766e?text=Allopathy+Hospital+Care';"
-                alt="Modern multi-specialty hospital corridor in India for Allopathy treatment" width="900" height="506"
-                decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                loading="lazy">
-            </div>
-            <div class="p-7 flex flex-col flex-grow">
-              <span
-                class="inline-block w-fit text-xs font-semibold px-3 py-1 rounded-full bg-[#eefaf5] text-[#007a58] border border-[#b8ebd4] mb-3">
-                Modern Medicine
-              </span>
-              <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2.5">Allopathy Treatment in India</h3>
-              <p class="text-slate-600 text-[0.95rem] mb-5">
-                Access specialist consultations, advanced diagnostics, surgical procedures, and hospital-based care
-                across leading multi-specialty centres in India.
-              </p>
-              <ul class="space-y-2.5 mb-7 text-[0.93rem] text-slate-600">
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                  <span>Cardiology, Orthopedics, Neurology &amp; Oncology</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                  <span>Diagnostic evaluations &amp; second-opinion coordination</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-4.5 h-4.5 text-[#009068] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                  <span>Structured pre-arrival treatment plans &amp; cost estimates</span>
-                </li>
+        <div class="imc-pill-grid">
+          <article class="imc-pill-card reveal">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x506/dcf5ea/007a58?text=Allopathy+Hospital+Care';"
+              alt="Hospital reception desk" width="900" height="506" decoding="async" loading="lazy">
+            <div class="imc-pill-body">
+              <span class="imc-pill-tag">Modern medicine</span>
+              <h3>Specialist Hospital Treatment in India</h3>
+              <p>Specialist consultations, advanced diagnostics, surgical procedures and hospital-based care across multi-speciality centres.</p>
+              <ul>
+                <li>Cardiology, Orthopedics, Neurology &amp; Oncology</li>
+                <li>Diagnostic evaluations &amp; second opinions</li>
+                <li>Pre-arrival treatment plans &amp; cost estimates</li>
               </ul>
-              <button type="button" data-open-modal="Allopathy Treatment in India"
-                class="mt-auto w-full bg-[#007a58] hover:bg-[#005f44] text-white font-semibold py-3 rounded-lg transition-colors min-h-[46px]">
-                Explore Allopathy
-              </button>
+              <button type="button" class="imc-pill-btn" data-open-modal="Allopathy Treatment in India">Explore Allopathy</button>
             </div>
           </article>
 
-          <!-- Ayurveda Card -->
-          <article
-            class="reveal bg-white border border-slate-200 rounded-[20px] overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
-            <div class="aspect-[16/9] overflow-hidden bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80"
-                onerror="this.onerror=null;this.src='https://placehold.co/900x506/f0fdf4/15803d?text=Ayurveda+Wellness+Retreat';"
-                alt="Traditional Ayurveda wellness retreat and holistic therapy in India" width="900" height="506"
-                decoding="async" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                loading="lazy">
-            </div>
-            <div class="p-7 flex flex-col flex-grow">
-              <span
-                class="inline-block w-fit text-xs font-semibold px-3 py-1 rounded-full bg-[#f0fdf4] text-[#15803d] border border-[#bbf7d0] mb-3">
-                Traditional Wellness
-              </span>
-              <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2.5">Ayurveda Treatment in India</h3>
-              <p class="text-slate-600 text-[0.95rem] mb-5">
-                Experience physician-supervised Ayurveda consultations, Panchakarma detoxification, stress recovery, and
-                restorative wellness programmes in serene settings.
-              </p>
-              <ul class="space-y-2.5 mb-7 text-[0.93rem] text-slate-600">
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                  <span>Panchakarma, Abhyanga &amp; Shirodhara therapies</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                  <span>Personalised diet, yoga &amp; lifestyle consultations</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-4.5 h-4.5 text-[#15803d] shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                  <span>Tranquil wellness stays designed for international guests</span>
-                </li>
+          <article class="imc-pill-card reveal">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x506/f0fdf4/15803d?text=Ayurveda+Wellness+Retreat';"
+              alt="Person doing yoga by the sea at sunset" width="900" height="506" decoding="async" loading="lazy">
+            <div class="imc-pill-body">
+              <span class="imc-pill-tag">Traditional wellness</span>
+              <h3>Ayurveda and Panchakarma in Kerala</h3>
+              <p>Physician-supervised Ayurveda consultations, Panchakarma detoxification, stress recovery and restorative wellness programmes.</p>
+              <ul>
+                <li>Panchakarma, Abhyanga &amp; Shirodhara therapies</li>
+                <li>Personalised diet, yoga &amp; lifestyle consultations</li>
+                <li>Tranquil wellness stays for international guests</li>
               </ul>
-              <button type="button" data-open-modal="Ayurveda Treatment in India"
-                class="mt-auto w-full bg-white hover:bg-[#f0fdf4] text-[#15803d] border-[1.5px] border-[#15803d] font-semibold py-3 rounded-lg transition-colors min-h-[46px]">
-                Explore Ayurveda
-              </button>
+              <button type="button" class="imc-pill-btn outline" data-open-modal="Ayurveda Treatment in India">Explore Ayurveda</button>
+            </div>
+          </article>
+
+          <article class="imc-pill-card reveal">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2VhZmFmMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhmZDNiNCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGZpbGw9InVybCgjZykiIGQ9Ik0wIDBoNDAwdjIyMEgweiIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9Ijk1IiByPSI3MCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjciLz48ZyBmaWxsPSIjMGY0YTQyIj48Y2lyY2xlIGN4PSIyMDAiIGN5PSI2NSIgcj0iMTgiLz48cGF0aCBkPSJNMjAwIDg2Yy0yMCAwLTI3IDE0LTMwIDM0bC0yOCAzMCA5IDggMzMtMjcgMyAyNGgyNmwzLTI0IDMzIDI3IDktOC0yOC0zMGMtMy0yMC0xMC0zNC0zMC0zNHoiLz48cGF0aCBkPSJNMTIyIDE3MmMyMi0yOCA2Mi0yNCA3OC04IDE2LTE2IDU2LTIwIDc4IDgtMjYgMjAtMTMwIDIwLTE1NiAweiIvPjwvZz48L3N2Zz4="
+              alt="Illustration of a person meditating" width="400" height="220" decoding="async" loading="lazy">
+            <div class="imc-pill-body">
+              <span class="imc-pill-tag">Mind and body</span>
+              <h3>Meditation and Yoga Therapy in Kerala</h3>
+              <p>Guided yoga and meditation programmes to support relaxation and recovery.</p>
+              <ul>
+                <li>Guided meditation and breathing</li>
+                <li>Yoga therapy sessions</li>
+                <li>Stress care and wellness retreats</li>
+              </ul>
+              <button type="button" class="imc-pill-btn outline" data-open-modal="Meditation and Yoga Therapy in Kerala">Explore Yoga</button>
             </div>
           </article>
         </div>
@@ -879,22 +1480,22 @@
       </div>
     </section>
 
-    <!-- 9. Patient Experiences (Soft Mint section) -->
-    <section id="stories" class="py-12 sm:py-16 lg:py-20 bg-[#eefaf5] scroll-mt-[76px]"
+    <!-- 9. Patient Experiences (#14532D) -->
+    <section id="stories" class="py-12 sm:py-16 lg:py-20 bg-[#14532D] scroll-mt-[76px]"
       aria-labelledby="stories-heading">
       <div class="w-full max-w-[1240px] mx-auto px-5">
         <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>
             <span
-              class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-3">
+              class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#14532D] bg-white/95 border border-[#86efac] px-3.5 py-1.5 rounded-full mb-3">
               Patient Experiences
             </span>
-            <h2 id="stories-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+            <h2 id="stories-heading" class="text-2xl sm:text-4xl font-bold text-white tracking-tight">
               Trusted by International Patients
             </h2>
           </div>
           <button type="button" data-open-modal="Share or Request Patient Stories"
-            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold text-[#007a58] hover:text-[#009068] transition-colors">
+            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold bg-white/95 hover:bg-white text-[#14532D] px-4 py-2 rounded-lg shadow-sm transition-colors">
             Read More Stories <span aria-hidden="true">&rarr;</span>
           </button>
         </div>
@@ -1146,24 +1747,157 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       document.documentElement.classList.add('js-reveal');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
       // 1. Sticky Header Elevation
       const header = document.querySelector('.site-header');
-      if (header) {
-        let scrollTicking = false;
-        const updateHeader = () => {
+      let scrollTicking = false;
+      const updateHeaderShadow = () => {
+        if (header) {
           header.classList.toggle('scrolled', window.scrollY > 12);
-          scrollTicking = false;
-        };
-        window.addEventListener('scroll', () => {
-          if (!scrollTicking) {
-            window.requestAnimationFrame(updateHeader);
-            scrollTicking = true;
+        }
+        scrollTicking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(updateHeaderShadow);
+          scrollTicking = true;
+        }
+      }, { passive: true });
+      updateHeaderShadow();
+
+      // 2. 3D Popular Treatments Carousel, Sheet Rise-In & Mobile DNA Helix
+      const stageEl = document.getElementById('st');
+      if (stageEl) {
+        const cards = [...stageEl.children];
+        let ang = 0;
+        let last = 0;
+        let hold = false;
+
+        stageEl.addEventListener('pointerenter', () => { hold = true; });
+        stageEl.addEventListener('pointerleave', () => { hold = false; });
+        stageEl.addEventListener('focusin', () => { hold = true; });
+        stageEl.addEventListener('focusout', () => { hold = false; });
+        stageEl.addEventListener('pointerdown', () => { hold = true; });
+        stageEl.addEventListener('pointerup', () => { hold = false; });
+        stageEl.addEventListener('pointercancel', () => { hold = false; });
+
+        const drawCarousel = () => {
+          if (window.innerWidth <= 600) {
+            const n = cards.length;
+            const u = (ang / (Math.PI * 2)) * n;
+            cards.forEach((c, i) => {
+              let d = ((i + u) % n + n) % n;
+              if (d > n / 2) d -= n;
+              const a = Math.abs(d);
+              c.style.transform = `translateX(${d * 124}px) scale(${1 - 0.08 * Math.min(a, 1)}) rotateY(${Math.max(-1, Math.min(1, d)) * 12}deg)`;
+              c.style.opacity = a > 2 ? 0 : 1 - 0.2 * Math.min(a, 1);
+              c.style.zIndex = 100 - Math.round(a * 10);
+            });
+            return;
           }
-        }, { passive: true });
-        updateHeader();
+          const R = Math.min(stageEl.clientWidth * 0.4, 440);
+          cards.forEach((c, i) => {
+            const a = ang + (i * Math.PI * 2) / cards.length;
+            const k = Math.cos(a);
+            c.style.transform = `translate3d(${Math.sin(a) * R}px,0,${k * 160 - 60}px) rotateY(${Math.sin(a) * 35}deg)`;
+            c.style.opacity = 0.35 + (0.65 * (k + 1)) / 2;
+            c.style.zIndex = Math.round((k + 1) * 100);
+          });
+        };
+
+        const spinCarousel = (t) => {
+          if (!last) last = t;
+          if (!hold && !prefersReducedMotion) {
+            ang += Math.min(t - last, 50) * 0.00045;
+          }
+          last = t;
+          drawCarousel();
+          window.requestAnimationFrame(spinCarousel);
+        };
+        window.requestAnimationFrame(spinCarousel);
       }
 
-      // 2. Mobile Navigation Drawer
+      const heroEl = document.querySelector('.imc-hero');
+      const riseEls = [...document.querySelectorAll('.imc-sheet-row, .imc-stage, .imc-cta')];
+      const updateSheetRise = () => {
+        if (prefersReducedMotion || !heroEl || riseEls.length === 0) return;
+        const h = window.innerHeight;
+        riseEls.forEach(el => {
+          const q = Math.min(Math.max((h - el.parentElement.getBoundingClientRect().top - el.offsetTop) / (h * 0.35), 0), 1);
+          el.style.opacity = q;
+          el.style.translate = `0 ${(1 - q) * 60}px`;
+        });
+      };
+      window.addEventListener('scroll', updateSheetRise, { passive: true });
+      window.addEventListener('resize', updateSheetRise);
+      updateSheetRise();
+
+      const hxCanvas = document.getElementById('hx');
+      if (hxCanvas && hxCanvas.getContext) {
+        const ctx = hxCanvas.getContext('2d');
+        const clearText = () => {
+          const b = hxCanvas.getBoundingClientRect();
+          const r = document.createRange();
+          ctx.save();
+          ctx.setTransform(2, 0, 0, 2, 0, 0);
+          ctx.globalAlpha = 1;
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.shadowColor = '#000';
+          ctx.shadowBlur = 28;
+          ctx.fillStyle = 'rgba(0,0,0,.92)';
+          document.querySelectorAll('.imc-tag, .imc-hero h1, .imc-hero-desc').forEach(el => {
+            r.selectNodeContents(el);
+            for (const c of r.getClientRects()) {
+              ctx.fillRect(c.left - b.left - 6, c.top - b.top - 3, c.width + 12, c.height + 6);
+            }
+          });
+          ctx.restore();
+        };
+        const drawHelix = (t) => {
+          window.requestAnimationFrame(drawHelix);
+          const w = hxCanvas.clientWidth;
+          const h = hxCanvas.clientHeight;
+          if (!w || !h) return;
+          if (hxCanvas.width !== w * 2 || hxCanvas.height !== h * 2) {
+            hxCanvas.width = w * 2;
+            hxCanvas.height = h * 2;
+          }
+          ctx.setTransform(2, 0, 0, 2, 0, 0);
+          ctx.clearRect(0, 0, w, h);
+          const big = w > 780;
+          ctx.translate(w * (big ? 0.47 : 0.72), h / 2);
+          ctx.rotate(0.38);
+          const R = big ? Math.min(w * 0.08, 120) : w * 0.2;
+          const spin = prefersReducedMotion ? 0 : t * 0.0009;
+          const pulse = prefersReducedMotion ? 1e4 : (t * 0.11) % (h * 1.3) - h * 0.65;
+          for (let y = -h * 0.65; y < h * 0.65; y += 17) {
+            const a = y * 0.022 + spin;
+            const x = Math.sin(a) * R;
+            const z = Math.cos(a);
+            ctx.globalAlpha = 0.16;
+            ctx.strokeStyle = '#178a67';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(x, y);
+            ctx.lineTo(-x, y);
+            ctx.stroke();
+            [[x, z], [-x, -z]].forEach(([px, k]) => {
+              ctx.globalAlpha = 0.2 + (0.25 * (k + 1)) / 2;
+              ctx.fillStyle = y > h * 0.12 ? '#c8ffe4' : '#178a67';
+              ctx.beginPath();
+              const q = Math.max(0, 1 - Math.abs(y - pulse) / 70);
+              ctx.globalAlpha = Math.min(1, ctx.globalAlpha + 0.4 * q);
+              ctx.arc(px, y, 4 + 2.5 * k + 2.5 * q, 0, 7);
+              ctx.fill();
+            });
+          }
+          clearText();
+        };
+        window.requestAnimationFrame(drawHelix);
+      }
+
+      // 3. Mobile Navigation Drawer
       const navToggle = document.getElementById('nav-toggle');
       const mobileNav = document.getElementById('mobile-nav');
       const iconOpen = document.getElementById('menu-icon-open');
@@ -1193,7 +1927,7 @@
         });
       }
 
-      // 3. Consultation Modal Logic
+      // 4. Consultation Modal Logic (delegated to support cloned treatment cards too)
       const modal = document.getElementById('consultation-modal');
       const modalClose = document.getElementById('modal-close');
       const modalForm = document.getElementById('modal-form');
@@ -1218,10 +1952,11 @@
         document.body.style.overflow = '';
       };
 
-      document.querySelectorAll('[data-open-modal]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          openModal(btn.getAttribute('data-open-modal'));
-        });
+      document.addEventListener('click', (e) => {
+        const trigger = e.target.closest('[data-open-modal]');
+        if (trigger) {
+          openModal(trigger.getAttribute('data-open-modal'));
+        }
       });
 
       if (modalClose) modalClose.addEventListener('click', closeModal);
