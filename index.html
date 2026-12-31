@@ -220,32 +220,33 @@
       </div>
     </section>
 
-    <!-- 3. Popular Treatments 3D Carousel Sheet -->
-    <section class="imc-sheet scroll-mt-[76px]" id="treatments" aria-labelledby="popular-treatments-heading">
-      <div class="imc-wrap">
-        <div class="imc-sheet-row">
-          <h2 id="popular-treatments-heading">Top Medical Treatments in Kerala, India</h2>
-          <button type="button" class="imc-view-all" data-open-modal="Treatment Information Enquiry">View all treatments</button>
+    <!-- 3. Popular Treatments 3D Carousel -->
+    <section class="imc-treatments scroll-mt-[76px]" id="treatments" aria-labelledby="popular-treatments-heading">
+      <div class="imc-wrap imc-tr-head">
+        <span class="imc-tr-kick">Treatments we coordinate</span>
+        <h2 id="popular-treatments-heading">Top Medical Treatments <em>in Kerala, India</em></h2>
+        <p>From specialist hospital care to traditional Ayurveda, tell us what you need and we help you plan it.</p>
+      </div>
+
+      <div class="imc-wrap imc-tr-stage" id="stage" aria-label="Popular treatments carousel">
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Cardiology"><b aria-hidden="true">&#10084;&#65039;</b><strong>Cardiology</strong><small>Heart care</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Orthopedics"><b aria-hidden="true">&#129460;</b><strong>Orthopedics</strong><small>Bones and joints</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Neurology"><b aria-hidden="true">&#129504;</b><strong>Neurology</strong><small>Brain and nerves</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Oncology"><b aria-hidden="true">&#127895;&#65039;</b><strong>Oncology</strong><small>Cancer care</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Ayurveda - Panchakarma"><b aria-hidden="true">&#127807;</b><strong>Panchakarma</strong><small>Ayurveda detox</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Ayurveda - Rejuvenation"><b aria-hidden="true">&#129719;</b><strong>Rejuvenation</strong><small>Restore and relax</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Spine Care"><b aria-hidden="true">&#129485;</b><strong>Spine Care</strong><small>Back and neck</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Eye Care"><b aria-hidden="true">&#128065;&#65039;</b><strong>Eye Care</strong><small>Vision treatment</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Dental Care"><b aria-hidden="true">&#129463;</b><strong>Dental Care</strong><small>Teeth and smile</small><u>Enquire &rarr;</u></button>
+        <button type="button" class="imc-tr-card" data-open-modal="Allopathy - Cosmetic Surgery"><b aria-hidden="true">&#10024;</b><strong>Cosmetic Surgery</strong><small>Aesthetic care</small><u>Enquire &rarr;</u></button>
+      </div>
+
+      <div class="imc-wrap imc-tr-cta">
+        <div>
+          <h3>Safe, Stress-Free Medical Travel to India</h3>
+          <p>From reviewing your medical records with Indian specialists to arranging your visa letter, airport transfer, and recovery stay, our coordinators stay with you at every step.</p>
         </div>
-        <div class="imc-stage" id="st" aria-label="Popular treatments carousel">
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Cardiology"><b>&#10084;&#65039;</b>Cardiology</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Orthopedics"><b>&#129460;</b>Orthopedics</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Neurology"><b>&#129504;</b>Neurology</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Oncology"><b>&#127895;&#65039;</b>Oncology</button>
-          <button type="button" class="imc-tr" data-open-modal="Ayurveda - Panchakarma"><b>&#127807;</b>Panchakarma</button>
-          <button type="button" class="imc-tr" data-open-modal="Ayurveda - Rejuvenation"><b>&#129719;</b>Rejuvenation</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Spine Care"><b>&#129485;</b>Spine Care</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Eye Care"><b>&#128065;&#65039;</b>Eye Care</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Dental Care"><b>&#129463;</b>Dental Care</button>
-          <button type="button" class="imc-tr" data-open-modal="Allopathy - Cosmetic Surgery"><b>&#10024;</b>Cosmetic Surgery</button>
-        </div>
-        <div class="imc-cta">
-          <div>
-            <h2>Safe, Stress-Free Medical Travel to India</h2>
-            <p>From reviewing your medical records with Indian specialists to arranging your visa letter, airport transfer, and recovery stay, our coordinators stay with you at every step.</p>
-          </div>
-          <button type="button" class="imc-btn" data-open-modal="Plan My Medical Journey">Plan Your Journey</button>
-        </div>
+        <button type="button" class="imc-tr-btn" data-open-modal="Plan My Medical Journey">Plan Your Journey</button>
       </div>
     </section>
 
@@ -260,9 +261,10 @@
 
         <div class="imc-pill-grid">
           <article class="imc-pill-card reveal">
-            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80"
+            <img src="images/pillar_allopathy_care.jpg"
               onerror="this.onerror=null;this.src='https://placehold.co/900x506/dcf5ea/007a58?text=Allopathy+Hospital+Care';"
-              alt="Hospital reception desk" width="900" height="506" decoding="async" loading="lazy">
+              alt="Indian specialist doctor consulting with an international patient in a modern Kerala hospital"
+              width="900" height="506" decoding="async" loading="lazy">
             <div class="imc-pill-body">
               <span class="imc-pill-tag">Modern medicine</span>
               <h3>Specialist Hospital Treatment in India</h3>
@@ -289,13 +291,15 @@
                 <li>Personalised diet, yoga &amp; lifestyle consultations</li>
                 <li>Tranquil wellness stays for international guests</li>
               </ul>
-              <button type="button" class="imc-pill-btn outline" data-open-modal="Ayurveda Treatment in India">Explore Ayurveda</button>
+              <button type="button" class="imc-pill-btn" data-open-modal="Ayurveda Treatment in India">Explore Ayurveda</button>
             </div>
           </article>
 
           <article class="imc-pill-card reveal">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2VhZmFmMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhmZDNiNCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGZpbGw9InVybCgjZykiIGQ9Ik0wIDBoNDAwdjIyMEgweiIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9Ijk1IiByPSI3MCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjciLz48ZyBmaWxsPSIjMGY0YTQyIj48Y2lyY2xlIGN4PSIyMDAiIGN5PSI2NSIgcj0iMTgiLz48cGF0aCBkPSJNMjAwIDg2Yy0yMCAwLTI3IDE0LTMwIDM0bC0yOCAzMCA5IDggMzMtMjcgMyAyNGgyNmwzLTI0IDMzIDI3IDktOC0yOC0zMGMtMy0yMC0xMC0zNC0zMC0zNHoiLz48cGF0aCBkPSJNMTIyIDE3MmMyMi0yOCA2Mi0yNCA3OC04IDE2LTE2IDU2LTIwIDc4IDgtMjYgMjAtMTMwIDIwLTE1NiAweiIvPjwvZz48L3N2Zz4="
-              alt="Illustration of a person meditating" width="400" height="220" decoding="async" loading="lazy">
+            <img src="images/pillar_yoga_kerala.jpg"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x506/eefaf5/0f4a42?text=Meditation+%26+Yoga+Kerala';"
+              alt="Guided meditation and yoga therapy in an open-air Kerala wellness pavilion"
+              width="900" height="506" decoding="async" loading="lazy">
             <div class="imc-pill-body">
               <span class="imc-pill-tag">Mind and body</span>
               <h3>Meditation and Yoga Therapy in Kerala</h3>
@@ -305,7 +309,7 @@
                 <li>Yoga therapy sessions</li>
                 <li>Stress care and wellness retreats</li>
               </ul>
-              <button type="button" class="imc-pill-btn outline" data-open-modal="Meditation and Yoga Therapy in Kerala">Explore Yoga</button>
+              <button type="button" class="imc-pill-btn" data-open-modal="Meditation and Yoga Therapy in Kerala">Explore Yoga</button>
             </div>
           </article>
         </div>

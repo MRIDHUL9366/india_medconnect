@@ -19,72 +19,48 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { passive: true });
   updateHeaderShadow();
 
-  // 2. 3D Popular Treatments Carousel, Sheet Rise-In & Mobile DNA Helix
-  const stageEl = document.getElementById('st');
-  if (stageEl) {
-    const cards = [...stageEl.children];
-    let ang = 0;
+  // 2. Continuous 3D Popular Treatments Carousel
+  const stage = document.getElementById('stage');
+  if (stage) {
+    const cards = [...stage.children];
+    const n = cards.length;
+    let angle = 0;
     let last = 0;
-    let hold = false;
 
-    stageEl.addEventListener('pointerenter', () => { hold = true; });
-    stageEl.addEventListener('pointerleave', () => { hold = false; });
-    stageEl.addEventListener('focusin', () => { hold = true; });
-    stageEl.addEventListener('focusout', () => { hold = false; });
-    stageEl.addEventListener('pointerdown', () => { hold = true; });
-    stageEl.addEventListener('pointerup', () => { hold = false; });
-    stageEl.addEventListener('pointercancel', () => { hold = false; });
-
-    const drawCarousel = () => {
-      if (window.innerWidth <= 600) {
-        const n = cards.length;
-        const u = (ang / (Math.PI * 2)) * n;
-        cards.forEach((c, i) => {
-          let d = ((i + u) % n + n) % n;
+    const place = () => {
+      const mobile = window.innerWidth <= 600;
+      const radius = Math.min(stage.clientWidth * 0.4, 440);
+      cards.forEach((card, i) => {
+        if (mobile) {
+          let d = ((i + (angle / (Math.PI * 2)) * n) % n + n) % n;
           if (d > n / 2) d -= n;
           const a = Math.abs(d);
-          c.style.transform = `translateX(${d * 124}px) scale(${1 - 0.08 * Math.min(a, 1)}) rotateY(${Math.max(-1, Math.min(1, d)) * 12}deg)`;
-          c.style.opacity = a > 2 ? 0 : 1 - 0.2 * Math.min(a, 1);
-          c.style.zIndex = 100 - Math.round(a * 10);
-        });
-        return;
-      }
-      const R = Math.min(stageEl.clientWidth * 0.4, 440);
-      cards.forEach((c, i) => {
-        const a = ang + (i * Math.PI * 2) / cards.length;
-        const k = Math.cos(a);
-        c.style.transform = `translate3d(${Math.sin(a) * R}px,0,${k * 160 - 60}px) rotateY(${Math.sin(a) * 35}deg)`;
-        c.style.opacity = 0.35 + (0.65 * (k + 1)) / 2;
-        c.style.zIndex = Math.round((k + 1) * 100);
+          card.style.transform = `translateX(${d * 164}px) scale(${1 - 0.08 * Math.min(a, 1)}) rotateY(${Math.max(-1, Math.min(1, d)) * 12}deg)`;
+          card.style.opacity = a > 2 ? 0 : 1 - 0.2 * Math.min(a, 1);
+          card.style.zIndex = 100 - Math.round(a * 10);
+          card.style.pointerEvents = 'auto';
+        } else {
+          const t = angle + (i * Math.PI * 2) / n;
+          const k = Math.cos(t);
+          card.style.transform = `translate3d(${Math.sin(t) * radius}px,0,${k * 160 - 60}px) rotateY(${Math.sin(t) * 35}deg)`;
+          card.style.opacity = Math.max(0, Math.min(1, 0.25 + k));
+          card.style.zIndex = Math.round((k + 1) * 100);
+          card.style.pointerEvents = k > 0 ? 'auto' : 'none';
+        }
       });
     };
 
-    const spinCarousel = (t) => {
-      if (!last) last = t;
-      if (!hold && !prefersReducedMotion) {
-        ang += Math.min(t - last, 50) * 0.00045;
+    const spin = (time) => {
+      if (!last) last = time;
+      if (!prefersReducedMotion) {
+        angle += Math.min(time - last, 50) * 0.00045;
       }
-      last = t;
-      drawCarousel();
-      window.requestAnimationFrame(spinCarousel);
+      last = time;
+      place();
+      window.requestAnimationFrame(spin);
     };
-    window.requestAnimationFrame(spinCarousel);
+    window.requestAnimationFrame(spin);
   }
-
-  const heroEl = document.querySelector('.imc-hero');
-  const riseEls = [...document.querySelectorAll('.imc-sheet-row, .imc-stage, .imc-cta')];
-  const updateSheetRise = () => {
-    if (prefersReducedMotion || !heroEl || riseEls.length === 0) return;
-    const h = window.innerHeight;
-    riseEls.forEach(el => {
-      const q = Math.min(Math.max((h - el.parentElement.getBoundingClientRect().top - el.offsetTop) / (h * 0.35), 0), 1);
-      el.style.opacity = q;
-      el.style.translate = `0 ${(1 - q) * 60}px`;
-    });
-  };
-  window.addEventListener('scroll', updateSheetRise, { passive: true });
-  window.addEventListener('resize', updateSheetRise);
-  updateSheetRise();
 
   const hxCanvas = document.getElementById('hx');
   if (hxCanvas && hxCanvas.getContext) {
