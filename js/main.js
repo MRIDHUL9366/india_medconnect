@@ -221,20 +221,20 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const name = document.getElementById('m-name').value.trim();
       const country = document.getElementById('m-country').value.trim();
+      const mobile = document.getElementById('m-mobile').value.trim();
       const email = document.getElementById('m-email').value.trim();
-      const interest = document.getElementById('m-interest').value.trim();
-      const message = document.getElementById('m-message').value.trim();
+      const interest = document.getElementById('m-interest')?.value.trim() || 'General Consultation';
 
-      if (!name || !country || !email || !message) {
+      if (!name || !country || !mobile || !email) {
         modalFeedback.className = 'block rounded-lg p-3.5 text-sm bg-red-50 text-red-800 border border-red-200';
         modalFeedback.textContent = 'Please fill in all required fields (*) before submitting.';
         return;
       }
 
       const waText = encodeURIComponent(
-        `Hello India MedConnect,\nName: ${name}\nCountry: ${country}\nEmail: ${email}\nTopic: ${interest}\nMessage: ${message}`
+        `Hello India MedConnect,\nName: ${name}\nCountry: ${country}\nMobile: ${mobile}\nEmail: ${email}\nTopic: ${interest}`
       );
-      modalWaLink.href = `https://wa.me/919876543210?text=${waText}`;
+      modalWaLink.href = `https://wa.me/917012971711?text=${waText}`;
       modalWaLink.classList.remove('hidden');
       modalWaLink.classList.add('inline-flex');
 
