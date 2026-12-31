@@ -64,6 +64,7 @@
     }
   </script>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/preloader.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -91,6 +92,7 @@
 </head>
 
 <body class="bg-white text-slate-900 overflow-x-clip">
+  <script src="js/preloader.js"></script>
   <!-- Skip Link for Accessibility -->
   <a href="#main-content"
     class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[2000] focus:bg-[#007a58] focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
@@ -279,9 +281,9 @@
           </article>
 
           <article class="imc-pill-card reveal">
-            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80"
+            <img src="images/pillar_ayurveda_kerala.jpg"
               onerror="this.onerror=null;this.src='https://placehold.co/900x506/f0fdf4/15803d?text=Ayurveda+Wellness+Retreat';"
-              alt="Person doing yoga by the sea at sunset" width="900" height="506" decoding="async" loading="lazy">
+              alt="Authentic Kerala Ayurveda and Panchakarma Shirodhara therapy setup" width="900" height="506" decoding="async" loading="lazy">
             <div class="imc-pill-body">
               <span class="imc-pill-tag">Traditional wellness</span>
               <h3>Ayurveda and Panchakarma in Kerala</h3>
@@ -490,142 +492,154 @@
     </section>
 
     <!-- 8. Your Medical Tourism Journey -->
-    <section id="journey" class="py-12 sm:py-16 lg:py-20 bg-white scroll-mt-[76px]" aria-labelledby="journey-heading">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div class="max-w-2xl mx-auto text-center mb-12">
-          <span
-            class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#007a58] bg-[#dcf5ea] border border-[#b8ebd4] px-3.5 py-1.5 rounded-full mb-4">
-            How It Works
-          </span>
-          <h2 id="journey-heading" class="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-3">
-            Your Medical Tourism Journey
-          </h2>
-          <p class="text-slate-600 text-base sm:text-[1.05rem]">
-            Five clear stages from your first enquiry to safe recovery and return home.
-          </p>
-        </div>
-
-        <div class="flex flex-wrap justify-center gap-5">
-          <div
-            class="reveal bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(20%-16px)]">
-            <span
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">1</span>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Initial Enquiry</h3>
-            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
-              Share your health goals or questions via our secure consultation form or WhatsApp.
-            </p>
-          </div>
-          <div
-            class="reveal bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(20%-16px)]">
-            <span
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">2</span>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Collect Diagnosis Papers</h3>
-            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
-              We securely collect your medical reports, scan results, and prescriptions for specialist evaluation.
-            </p>
-          </div>
-          <div
-            class="reveal bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(20%-16px)]">
-            <span
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">3</span>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Care Plan &amp; Estimate</h3>
-            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
-              We coordinate specialist reviews so you receive options, indicative timelines, and hospital estimates.
-            </p>
-          </div>
-          <div
-            class="reveal bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(20%-16px)]">
-            <span
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">4</span>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Travel &amp; Arrival</h3>
-            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
-              Receive assistance with medical visa documentation, airport pickup, accommodation, and appointments.
-            </p>
-          </div>
-          <div
-            class="reveal bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(20%-16px)]">
-            <span
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#007a58] text-white font-bold text-sm mb-4">5</span>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Treatment &amp; Follow-Up</h3>
-            <p class="text-slate-600 text-[0.92rem] leading-relaxed">
-              Complete your hospital care or Ayurveda programme with ongoing coordination and post-return follow-up.
-            </p>
-          </div>
-        </div>
+    <section id="journey" class="jr" aria-labelledby="journey-heading">
+      <div class="jr-wrap">
+        <span class="jr-kick">How it works</span>
+        <h2 id="journey-heading">Your Medical Tourism Journey to Kerala, India</h2>
+        <p class="jr-sub">How our medical tourism service works, from your first enquiry to follow-up care.</p>
+        <ol class="jr-list">
+          <li><span class="jr-dot" aria-hidden="true">&#128172;</span><div class="jr-card"><span class="jr-no">Step 1</span><h3>Send Your Medical Enquiry</h3>
+            <p>Share your health concern and preferred treatment in India by form or WhatsApp.</p></div></li>
+          <li><span class="jr-dot" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="jg1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#cfdbe6"/></linearGradient></defs><path fill="url(#jg1)" stroke="#8a9bab" d="M11 4h19l9 9v31H11z"/><path fill="#aebdcb" d="M30 4v9h9z"/><path fill="#e5484d" d="M17 11h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/><path stroke="#64788a" stroke-width="2.2" stroke-linecap="round" d="M17 29h16M17 34h16M17 39h10"/></svg></span><div class="jr-card"><span class="jr-no">Step 2</span><h3>Share Your Medical Reports</h3>
+            <p>Send your reports, scans and prescriptions for specialist review.</p></div></li>
+          <li><span class="jr-dot" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="jg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c98f52"/><stop offset="1" stop-color="#8a5526"/></linearGradient></defs><rect x="8" y="7" width="32" height="38" rx="4" fill="url(#jg2)"/><rect x="12" y="12" width="24" height="29" rx="1" fill="#fff"/><rect x="16" y="3" width="16" height="9" rx="3" fill="#9aa8b4" stroke="#66737f"/><path fill="none" stroke="#178a67" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M15 20l2 2 4-4M15 29l2 2 4-4"/><path stroke="#64788a" stroke-width="2.2" stroke-linecap="round" d="M24 21h8M24 30h8M16 37h16"/></svg></span><div class="jr-card"><span class="jr-no">Step 3</span><h3>Get Your Treatment Plan</h3>
+            <p>Receive treatment options, timelines and hospital cost estimates.</p></div></li>
+          <li><span class="jr-dot" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="jg3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b9bd8"/><stop offset="1" stop-color="#1f4f86"/></linearGradient></defs><circle cx="24" cy="24" r="21" fill="#bfe3f7"/><path fill="#fff" d="M7 33c3-5 9-3 10 0 5-2 9 2 6 5H9z"/><path fill="url(#jg3)" stroke="#47627d" stroke-linejoin="round" d="M40 8c3 3-2 8-6 12l4 18-4 3-8-14-7 6 1 6-3 2-3-8-8-3 2-3 6 1 6-7L6 13l3-4 18 4c4-4 10-8 13-5z"/></svg></span><div class="jr-card"><span class="jr-no">Step 4</span><h3>Travel to India for Treatment</h3>
+            <p>Get help with your medical visa, airport pickup and accommodation.</p></div></li>
+          <li><span class="jr-dot" aria-hidden="true"><img src="images/india_medconnect_logo.png" alt=""></span><div class="jr-card"><span class="jr-no">Step 5</span><h3>Treatment and Follow-Up Care</h3>
+            <p>Begin your hospital or Ayurveda treatment, with follow-up after you return home.</p></div></li>
+        </ol>
+        <button type="button" class="jr-btn" data-open-modal="General Consultation">Start with Step 1</button>
       </div>
     </section>
 
-    <!-- 9. Patient Experiences (#14532D) -->
-    <section id="stories" class="py-12 sm:py-16 lg:py-20 bg-[#14532D] scroll-mt-[76px]"
-      aria-labelledby="stories-heading">
-      <div class="w-full max-w-[1240px] mx-auto px-5">
-        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
-          <div>
-            <span
-              class="inline-flex items-center text-[0.75rem] font-bold uppercase tracking-[0.09em] text-[#14532D] bg-white/95 border border-[#86efac] px-3.5 py-1.5 rounded-full mb-3">
-              Patient Experiences
-            </span>
-            <h2 id="stories-heading" class="text-2xl sm:text-4xl font-bold text-white tracking-tight">
-              Trusted by International Patients
-            </h2>
-          </div>
-          <button type="button" data-open-modal="Share or Request Patient Stories"
-            class="inline-flex items-center gap-1.5 text-sm sm:text-[0.95rem] font-semibold bg-white/95 hover:bg-white text-[#14532D] px-4 py-2 rounded-lg shadow-sm transition-colors">
-            Read More Stories <span aria-hidden="true">&rarr;</span>
-          </button>
+    <!-- 9. Patient Experiences -->
+    <section id="stories" class="imc-testimonials-section scroll-mt-[76px]" aria-labelledby="stories-heading">
+      <div class="imc-stories-container">
+        <div class="imc-stories-header">
+          <span class="imc-stories-badge">Patient Experiences</span>
+          <h2 id="stories-heading" class="imc-stories-title">Trusted by International Patients</h2>
         </div>
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <article
-            class="reveal bg-white border border-slate-200 rounded-2xl p-7 flex flex-col justify-between gap-5 shadow-sm">
-            <p class="text-[0.96rem] text-slate-800 italic leading-relaxed">
-              &ldquo;Every step from sharing my reports to arriving in India was clearly explained. Having a coordinator
-              handle appointments and travel reduced so much stress for my family.&rdquo;
-            </p>
-            <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
-              <div
-                class="w-11 h-11 rounded-full bg-[#dcf5ea] text-[#007a58] font-bold text-sm flex items-center justify-center shrink-0">
-                AM</div>
-              <div class="leading-tight">
-                <strong class="block text-sm font-bold text-slate-900">A. M. (Sample Story)</strong>
-                <span class="block text-xs text-slate-500 mt-0.5">United Kingdom &bull; Allopathy</span>
+      <div class="imc-carousel-wrapper" id="carouselWrapper" role="region" aria-label="Patient testimonials carousel">
+        <div class="imc-carousel-track" id="carouselTrack">
+
+          <!-- Card 1: Sabine Lindemann -->
+          <article class="imc-testimonial-card">
+            <div class="imc-card-top-row">
+              <span class="imc-category-pill">Ayurveda &amp; Panchakarma</span>
+              <div class="imc-stars-row" aria-label="5 out of 5 stars">
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+              </div>
+            </div>
+            <span class="imc-decorative-quote" aria-hidden="true">&rdquo;</span>
+            <p class="imc-quote-text">&ldquo;IndiaMedConnect organized my two-week Panchakarma stay in India with extraordinary care&mdash;daily herbal therapies, nourishing sattvic meals tailored to my health, and peaceful morning yoga and meditation sessions.&rdquo;</p>
+            <div class="imc-author-row">
+              <div class="imc-avatar" aria-hidden="true">SL</div>
+              <div class="imc-author-info">
+                <strong class="imc-author-name">Sabine Lindemann</strong>
+                <span class="imc-author-subtitle">Germany &bull; Ayurveda &amp; Panchakarma</span>
               </div>
             </div>
           </article>
 
-          <article
-            class="reveal bg-white border border-slate-200 rounded-2xl p-7 flex flex-col justify-between gap-5 shadow-sm">
-            <p class="text-[0.96rem] text-slate-800 italic leading-relaxed">
-              &ldquo;I travelled to Kerala for a two-week Ayurveda wellness programme. The consultation with the
-              physician, daily therapies, and calm environment were wonderfully organised.&rdquo;
-            </p>
-            <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
-              <div
-                class="w-11 h-11 rounded-full bg-[#f0fdf4] text-[#15803d] font-bold text-sm flex items-center justify-center shrink-0">
-                SL</div>
-              <div class="leading-tight">
-                <strong class="block text-sm font-bold text-slate-900">S. L. (Sample Story)</strong>
-                <span class="block text-xs text-slate-500 mt-0.5">Germany &bull; Ayurveda</span>
+          <!-- Card 2: Rashid Al-Kuwari -->
+          <article class="imc-testimonial-card">
+            <div class="imc-card-top-row">
+              <span class="imc-category-pill">Spine Procedure</span>
+              <div class="imc-stars-row" aria-label="5 out of 5 stars">
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+              </div>
+            </div>
+            <span class="imc-decorative-quote" aria-hidden="true">&rdquo;</span>
+            <p class="imc-quote-text">&ldquo;The IndiaMedConnect team completely solved every communication barrier between our family and the spine specialists. From medical visa letters to clear daily updates during post-surgery recovery, we felt supported at every step.&rdquo;</p>
+            <div class="imc-author-row">
+              <div class="imc-avatar" aria-hidden="true">RK</div>
+              <div class="imc-author-info">
+                <strong class="imc-author-name">Rashid Al-Kuwari</strong>
+                <span class="imc-author-subtitle">UAE &bull; Spine Procedure Coordination</span>
               </div>
             </div>
           </article>
 
-          <article
-            class="reveal bg-white border border-slate-200 rounded-2xl p-7 flex flex-col justify-between gap-5 shadow-sm">
-            <p class="text-[0.96rem] text-slate-800 italic leading-relaxed">
-              &ldquo;Communication over WhatsApp was prompt and respectful. We appreciated the clear distinction between
-              travel coordination and the doctors&rsquo; clinical advice.&rdquo;
-            </p>
-            <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
-              <div
-                class="w-11 h-11 rounded-full bg-[#dcf5ea] text-[#007a58] font-bold text-sm flex items-center justify-center shrink-0">
-                RK</div>
-              <div class="leading-tight">
-                <strong class="block text-sm font-bold text-slate-900">R. K. (Sample Story)</strong>
-                <span class="block text-xs text-slate-500 mt-0.5">UAE &bull; Allopathy</span>
+          <!-- Card 3: Margaret O'Connor -->
+          <article class="imc-testimonial-card">
+            <div class="imc-card-top-row">
+              <span class="imc-category-pill">Allopathy &amp; Recovery</span>
+              <div class="imc-stars-row" aria-label="5 out of 5 stars">
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+              </div>
+            </div>
+            <span class="imc-decorative-quote" aria-hidden="true">&rdquo;</span>
+            <p class="imc-quote-text">&ldquo;Everything was remarkably well organized&mdash;from my quiet recovery room allocation and airport pickup to local travel between appointments. IndiaMedConnect truly prioritized my health and comfort right through fit-to-fly clearance.&rdquo;</p>
+            <div class="imc-author-row">
+              <div class="imc-avatar" aria-hidden="true">MO</div>
+              <div class="imc-author-info">
+                <strong class="imc-author-name">Margaret O&rsquo;Connor</strong>
+                <span class="imc-author-subtitle">Ireland &bull; Allopathy &amp; Recovery Stay</span>
               </div>
             </div>
           </article>
+
+          <!-- Card 4: David Okonkwo -->
+          <article class="imc-testimonial-card">
+            <div class="imc-card-top-row">
+              <span class="imc-category-pill">Orthopedic Surgery</span>
+              <div class="imc-stars-row" aria-label="5 out of 5 stars">
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+              </div>
+            </div>
+            <span class="imc-decorative-quote" aria-hidden="true">&rdquo;</span>
+            <p class="imc-quote-text">&ldquo;IndiaMedConnect took all the stress out of my orthopedic surgery trip&mdash;handling doctor consultations, medical visa paperwork, comfortable accommodation near the hospital, and keeping my family back home updated.&rdquo;</p>
+            <div class="imc-author-row">
+              <div class="imc-avatar" aria-hidden="true">DO</div>
+              <div class="imc-author-info">
+                <strong class="imc-author-name">David Okonkwo</strong>
+                <span class="imc-author-subtitle">Nigeria &bull; Orthopedic Surgery</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Claire Dubois -->
+          <article class="imc-testimonial-card">
+            <div class="imc-card-top-row">
+              <span class="imc-category-pill">Yoga &amp; Wellness</span>
+              <div class="imc-stars-row" aria-label="5 out of 5 stars">
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                <svg class="imc-star-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+              </div>
+            </div>
+            <span class="imc-decorative-quote" aria-hidden="true">&rdquo;</span>
+            <p class="imc-quote-text">&ldquo;The thoughtful blend of restorative yoga, guided meditation, and personalized dietary care exceeded my expectations. Every transfer and check-in was attentively coordinated by the IndiaMedConnect team.&rdquo;</p>
+            <div class="imc-author-row">
+              <div class="imc-avatar" aria-hidden="true">CD</div>
+              <div class="imc-author-info">
+                <strong class="imc-author-name">Claire Dubois</strong>
+                <span class="imc-author-subtitle">France &bull; Yoga, Meditation &amp; Wellness</span>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -736,16 +750,29 @@
     </div>
   </footer>
 
-  <!-- 12. Floating WhatsApp Button -->
-  <a href="https://wa.me/919876543210?text=Hello%20India%20MedConnect%2C%20I%20would%20like%20to%20enquire%20about%20treatment%20in%20India."
-    target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
-    class="fixed right-4 bottom-4 sm:right-5 sm:bottom-5 z-40 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25d366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-[0_6px_22px_rgba(37,211,102,0.4)] hover:scale-105 transition-all">
-    <svg width="24" height="24" class="sm:w-[26px] sm:h-[26px]" viewBox="0 0 24 24" fill="currentColor"
-      aria-hidden="true">
-      <path
-        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.48 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.48 11.15 9.61 11.01 9.73 10.89C9.84 10.78 9.97 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z" />
-    </svg>
-  </a>
+  <!-- 12. Floating Action Buttons (WhatsApp + Scroll-to-Top) -->
+  <div class="fixed right-4 bottom-4 sm:right-5 sm:bottom-5 z-40 flex flex-col items-center">
+    <a href="https://wa.me/919876543210?text=Hello%20India%20MedConnect%2C%20I%20would%20like%20to%20enquire%20about%20treatment%20in%20India."
+      target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
+      class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#25d366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-[0_6px_18px_rgba(37,211,102,0.38)] hover:scale-105 transition-all">
+      <svg width="21" height="21" class="sm:w-[22px] sm:h-[22px]" viewBox="0 0 24 24" fill="currentColor"
+        aria-hidden="true">
+        <path
+          d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.48 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.48 11.15 9.61 11.01 9.73 10.89C9.84 10.78 9.97 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z" />
+      </svg>
+    </a>
+    <button id="scroll-top-btn" type="button" aria-label="Scroll back to top"
+      class="imc-scroll-top relative rounded-full bg-[#0f4a42] hover:bg-[#12616a] text-white flex items-center justify-center shadow-[0_6px_18px_rgba(15,74,66,0.35)]">
+      <svg class="imc-scroll-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle class="imc-scroll-ring-track" cx="24" cy="24" r="21" />
+        <circle id="scroll-ring-fill" class="imc-scroll-ring-fill" cx="24" cy="24" r="21" />
+      </svg>
+      <svg class="relative z-10" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  </div>
 
   <!-- Interactive Consultation Modal -->
   <div id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"

@@ -2,15 +2,32 @@ document.addEventListener('DOMContentLoaded', () => {
   document.documentElement.classList.add('js-reveal');
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. Sticky Header Elevation
+  // 1. Sticky Header Elevation & Scroll-to-Top Progress Ring
   const header = document.querySelector('.site-header');
+  const scrollTopBtn = document.getElementById('scroll-top-btn');
+  const scrollRingFill = document.getElementById('scroll-ring-fill');
+  const ringCircumference = 131.95;
   let scrollTicking = false;
   const updateHeaderShadow = () => {
+    const y = window.scrollY;
     if (header) {
-      header.classList.toggle('scrolled', window.scrollY > 12);
+      header.classList.toggle('scrolled', y > 12);
+    }
+    if (scrollTopBtn) {
+      scrollTopBtn.classList.toggle('is-visible', y > 300);
+    }
+    if (scrollRingFill) {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const progress = Math.min(1, Math.max(0, y / maxScroll));
+      scrollRingFill.style.strokeDashoffset = String(ringCircumference * (1 - progress));
     }
     scrollTicking = false;
   };
+  if (scrollTopBtn) {
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+    });
+  }
   window.addEventListener('scroll', () => {
     if (!scrollTicking) {
       window.requestAnimationFrame(updateHeaderShadow);
@@ -240,5 +257,23 @@ document.addEventListener('DOMContentLoaded', () => {
     revealEls.forEach(el => observer.observe(el));
   } else {
     revealEls.forEach(el => el.classList.add('visible'));
+  }
+  // 5. Pause #journey animations when off-screen
+  const journeySection = document.getElementById('journey');
+  if (journeySection && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      journeySection.classList.toggle('paused', !entry.isIntersecting);
+    }).observe(journeySection);
+  }
+
+  // 6. Continuous Infinite Marquee (Left to Right) for #stories
+  const carouselTrack = document.getElementById('carouselTrack');
+  if (carouselTrack) {
+    const originalCards = Array.from(carouselTrack.children);
+    originalCards.forEach((card) => {
+      const clone = card.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      carouselTrack.appendChild(clone);
+    });
   }
 });
